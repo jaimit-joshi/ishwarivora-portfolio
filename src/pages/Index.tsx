@@ -1,13 +1,35 @@
-// Update this page (the content is just a fallback if you fail to update the page)
+import Layout from "@/components/layout/Layout";
+import HeroSection from "@/components/home/HeroSection";
+import FeaturedProjects from "@/components/home/FeaturedProjects";
+import PhilosophySection from "@/components/home/PhilosophySection";
+import heroImage from "@/assets/hero-image.jpg";
+import project1 from "@/assets/project-1.jpg";
+import project2 from "@/assets/project-2.jpg";
+
+const featuredProjects = [
+  {
+    id: "1",
+    title: "Metamorphosis Collection",
+    category: "Ready-to-Wear",
+    image: project1,
+    slug: "metamorphosis-collection",
+  },
+  {
+    id: "2",
+    title: "Sculptural Draping Study",
+    category: "Technical Work",
+    image: project2,
+    slug: "sculptural-draping",
+  },
+];
 
 const Index = () => {
   return (
-    <div className="flex min-h-screen items-center justify-center bg-background">
-      <div className="text-center">
-        <h1 className="mb-4 text-4xl font-bold">Welcome to Your Blank App</h1>
-        <p className="text-xl text-muted-foreground">Start building your amazing project here!</p>
-      </div>
-    </div>
+    <Layout>
+      <HeroSection heroImage={heroImage} />
+      <FeaturedProjects projects={featuredProjects} />
+      <PhilosophySection />
+    </Layout>
   );
 };
 
