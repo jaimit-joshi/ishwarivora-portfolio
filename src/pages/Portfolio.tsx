@@ -1,10 +1,10 @@
 import { useState, useRef, useEffect } from "react";
 import Layout from "@/components/layout/Layout";
 import ProjectCard from "@/components/ui/ProjectCard";
-import project1 from "@/assets/project-1.jpg";
-import project2 from "@/assets/project-2.jpg";
-import project3 from "@/assets/project-3.jpg";
-import project4 from "@/assets/project-4.jpg";
+import contemporaryTop1 from "@/assets/contemporary-top-1.jpg";
+import contemporaryTop2 from "@/assets/contemporary-top-2.jpg";
+import contemporaryTop3 from "@/assets/contemporary-top-3.jpg";
+
 const categories = [{
   id: "all",
   name: "All Work"
@@ -21,42 +21,25 @@ const categories = [{
   id: "illustrations",
   name: "Illustrations"
 }];
+
 const projects = [{
   id: "1",
-  title: "Metamorphosis Collection",
+  title: "The Contemporary Top",
   category: "collections",
-  image: project1,
-  slug: "metamorphosis-collection"
+  image: contemporaryTop3,
+  slug: "contemporary-top"
 }, {
   id: "2",
-  title: "Sculptural Draping Study",
+  title: "The Contemporary Top - Back Detail",
   category: "technical",
-  image: project2,
-  slug: "sculptural-draping"
+  image: contemporaryTop1,
+  slug: "contemporary-top-back"
 }, {
   id: "3",
-  title: "Capsule Essentials",
-  category: "collections",
-  image: project3,
-  slug: "capsule-essentials"
-}, {
-  id: "4",
-  title: "Evening Wear Sketches",
-  category: "illustrations",
-  image: project4,
-  slug: "evening-wear-sketches"
-}, {
-  id: "5",
-  title: "Deconstruction Series",
-  category: "concepts",
-  image: project1,
-  slug: "deconstruction-series"
-}, {
-  id: "6",
-  title: "Pattern Development",
+  title: "The Contemporary Top - Full View",
   category: "technical",
-  image: project2,
-  slug: "pattern-development"
+  image: contemporaryTop2,
+  slug: "contemporary-top-full"
 }];
 const Portfolio = () => {
   const [activeCategory, setActiveCategory] = useState("all");
