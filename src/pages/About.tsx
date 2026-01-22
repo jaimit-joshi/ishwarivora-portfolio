@@ -45,20 +45,13 @@ const About = () => {
 
               <div className="space-y-4 body-text text-muted-foreground">
                 <p>
-                  Currently pursuing a Bachelor of Fine Arts in Fashion Design at 
-                  Parsons School of Design, I am deeply passionate about exploring 
-                  the intersection of conceptual narratives and wearable art.
+                  I am a Fashion Design student with a strong and evolving interest in visual communication and storytelling. My academic training has provided me with a solid foundation in garment construction, textile development, and fashion illustration, equipping me with both technical proficiency and an understanding of materiality. Beyond these core skills, I am increasingly drawn to the conceptual and communicative potential of design—how fashion can function as a visual language that conveys ideas, emotions, and cultural narratives.
                 </p>
                 <p>
-                  My design philosophy centers on the dialogue between the body and 
-                  garment—how fabric can transform, protect, and empower. I draw 
-                  inspiration from architectural forms, organic textures, and the 
-                  rich heritage of couture construction techniques.
+                  I am particularly interested in the intersection of fashion and communication design, where garments extend beyond aesthetics to become mediums of expression, dialogue, and social commentary. I view design as a powerful tool for shaping narratives, influencing perception, and amplifying voices that may otherwise remain unheard. Through this interdisciplinary approach, I aim to create work that is not only visually compelling but also intentional, research-driven, and culturally resonant.
                 </p>
                 <p>
-                  With a commitment to sustainable practice, I explore innovative 
-                  materials and mindful production methods, believing that the future 
-                  of fashion must embrace responsibility without compromising creativity.
+                  As I continue to develop my practice, I am eager to explore projects that integrate fashion with visual storytelling, branding, and narrative-driven design, allowing aesthetics to serve a deeper purpose rooted in meaning, identity, and impact.
                 </p>
               </div>
 
