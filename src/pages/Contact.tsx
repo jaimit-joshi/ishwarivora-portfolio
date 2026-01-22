@@ -123,11 +123,13 @@ const Contact = () => {
                   Social
                 </h3>
                 <div className="space-y-4">
-                  <a href="https://instagram.com" target="_blank" rel="noopener noreferrer" className="flex items-center gap-4 text-foreground hover:text-primary transition-colors duration-300 group">@style_by_ish<Instagram size={20} className="text-muted-foreground group-hover:text-primary" />
-                    <span className="body-text">@alexandra.atelier</span>
+                  <a href="https://instagram.com" target="_blank" rel="noopener noreferrer" className="flex items-center gap-4 text-foreground hover:text-primary transition-colors duration-300 group">
+                    <Instagram size={20} className="text-muted-foreground group-hover:text-primary" />
+                    <span className="body-text">@style_by_ish</span>
                   </a>
-                  <a href="https://linkedin.com" target="_blank" rel="noopener noreferrer" className="flex items-center gap-4 text-foreground hover:text-primary transition-colors duration-300 group">Ishwari Vora<Linkedin size={20} className="text-muted-foreground group-hover:text-primary" />
-                    <span className="body-text">Alexandra Chen</span>
+                  <a href="https://linkedin.com" target="_blank" rel="noopener noreferrer" className="flex items-center gap-4 text-foreground hover:text-primary transition-colors duration-300 group">
+                    <Linkedin size={20} className="text-muted-foreground group-hover:text-primary" />
+                    <span className="body-text">Ishwari Vora</span>
                   </a>
                 </div>
               </div>
