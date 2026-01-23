@@ -117,6 +117,10 @@ import menswearJacket2 from "@/assets/menswear-jacket-2.jpg";
 import menswearJacket3 from "@/assets/menswear-jacket-3.jpg";
 import menswearJacket4 from "@/assets/menswear-jacket-4.jpg";
 
+// Womenswear Streetwear Illustrations images
+import streetwearIllus1 from "@/assets/streetwear-illus-1.jpg";
+import streetwearIllus2 from "@/assets/streetwear-illus-2.jpg";
+
 // The Brawny Denim concept images
 import brawnyDenim1 from "@/assets/brawny-denim-1.jpg";
 import brawnyDenim2 from "@/assets/brawny-denim-2.jpg";
@@ -328,6 +332,14 @@ const projects = [
     category: "illustrations",
     coverImage: womenswearRtw1,
     images: [womenswearRtw1, womenswearRtw2, womenswearRtw3],
+    year: "2024",
+  },
+  {
+    id: "womenswear-streetwear-illustrations",
+    title: "Womenswear Streetwear Illustrations",
+    category: "illustrations",
+    coverImage: streetwearIllus1,
+    images: [streetwearIllus1, streetwearIllus2],
     year: "2024",
   },
   {
