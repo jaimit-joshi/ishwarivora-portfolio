@@ -92,8 +92,8 @@ const projects = [
     year: "2024",
   },
   {
-    id: "denim-playful-minimalism",
-    title: "Women's Denim: Playful Minimalism",
+    id: "levis-brand-analysis",
+    title: "Levi's Project - Brand Analysis",
     category: "technical",
     coverImage: denimProject1,
     images: [
