@@ -65,11 +65,6 @@ import laceJeans9 from "@/assets/lace-jeans-9.jpg";
 import laceJeans10 from "@/assets/lace-jeans-10.jpg";
 import laceJeans11 from "@/assets/lace-jeans-11.jpg";
 
-// Women's RTW Collection-Summer Collection images
-import womenswearRtw1 from "@/assets/womenswear-rtw-1.jpg";
-import womenswearRtw2 from "@/assets/womenswear-rtw-2.jpg";
-import womenswearRtw3 from "@/assets/womenswear-rtw-3.jpg";
-
 // Digital Textile Design-Animal Prints images
 import animalPrints1 from "@/assets/animal-prints-1.jpg";
 import animalPrints2 from "@/assets/animal-prints-2.jpg";
@@ -242,12 +237,6 @@ const projects = [
     year: "2024",
   },
   {
-    id: "womenswear-rtw-summer",
-    title: "Women's RTW Collection-Summer Collection",
-    category: "illustrations",
-    coverImage: womenswearRtw1,
-    images: [womenswearRtw1, womenswearRtw2, womenswearRtw3],
-    year: "2024",
   },
   {
     id: "digital-textile-animal-prints",
