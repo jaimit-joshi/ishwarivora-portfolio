@@ -97,6 +97,18 @@ import noorEAjrakh4 from "@/assets/noor-e-ajrakh-4.jpg";
 import noorEAjrakh5 from "@/assets/noor-e-ajrakh-5.jpg";
 import noorEAjrakh6 from "@/assets/noor-e-ajrakh-6.jpg";
 import noorEAjrakh7 from "@/assets/noor-e-ajrakh-7.jpg";
+
+// Digital Textile Design-Swimwear images
+import swimwear1 from "@/assets/swimwear-1.jpg";
+import swimwear2 from "@/assets/swimwear-2.jpg";
+import swimwear3 from "@/assets/swimwear-3.jpg";
+import swimwear4 from "@/assets/swimwear-4.jpg";
+import swimwear5 from "@/assets/swimwear-5.jpg";
+import swimwear6 from "@/assets/swimwear-6.jpg";
+import swimwear7 from "@/assets/swimwear-7.jpg";
+import swimwear8 from "@/assets/swimwear-8.jpg";
+import swimwear9 from "@/assets/swimwear-9.jpg";
+import swimwear10 from "@/assets/swimwear-10.jpg";
 import noorEAjrakh8 from "@/assets/noor-e-ajrakh-8.jpg";
 
 const categories = [
@@ -261,6 +273,25 @@ const projects = [
       noorEAjrakh5,
       noorEAjrakh6,
       noorEAjrakh7,
+    ],
+    year: "2024",
+  },
+  {
+    id: "digital-textile-swimwear",
+    title: "Digital Textile Design-Swimwear",
+    category: "technical",
+    coverImage: swimwear1,
+    images: [
+      swimwear1,
+      swimwear2,
+      swimwear3,
+      swimwear4,
+      swimwear5,
+      swimwear6,
+      swimwear7,
+      swimwear8,
+      swimwear9,
+      swimwear10,
     ],
     year: "2024",
   },
