@@ -15,6 +15,10 @@ import flaredSkirt4 from "@/assets/flared-skirt-4.jpg";
 import flaredSkirt5 from "@/assets/flared-skirt-5.jpg";
 import flaredSkirt6 from "@/assets/flared-skirt-6.jpg";
 
+// Geometric Garment collection images
+import geometricGarment1 from "@/assets/geometric-garment-1.jpg";
+import geometricGarment2 from "@/assets/geometric-garment-2.jpg";
+
 const categories = [
   { id: "all", name: "All Work" },
   { id: "collections", name: "Collections" },
@@ -39,6 +43,14 @@ const projects = [
     category: "collections",
     coverImage: flaredSkirt1,
     images: [flaredSkirt1, flaredSkirt2, flaredSkirt3, flaredSkirt4, flaredSkirt5, flaredSkirt6],
+    year: "2024",
+  },
+  {
+    id: "geometric-garment",
+    title: "The Geometric Garment",
+    category: "collections",
+    coverImage: geometricGarment1,
+    images: [geometricGarment1, geometricGarment2],
     year: "2024",
   },
 ];
