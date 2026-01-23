@@ -1,6 +1,5 @@
 import { useRef, useEffect, useState } from "react";
 import { Link } from "react-router-dom";
-import ProjectCard from "../ui/ProjectCard";
 import { ArrowRight } from "lucide-react";
 
 interface Project {
@@ -8,14 +7,16 @@ interface Project {
   title: string;
   category: string;
   image: string;
+  images: string[];
   slug: string;
 }
 
 interface FeaturedProjectsProps {
   projects: Project[];
+  onProjectClick: (project: Project) => void;
 }
 
-const FeaturedProjects = ({ projects }: FeaturedProjectsProps) => {
+const FeaturedProjects = ({ projects, onProjectClick }: FeaturedProjectsProps) => {
   const sectionRef = useRef<HTMLElement>(null);
   const [isVisible, setIsVisible] = useState(false);
 
@@ -74,18 +75,44 @@ const FeaturedProjects = ({ projects }: FeaturedProjectsProps) => {
           {projects.map((project, index) => (
             <div
               key={project.id}
-              className={`transition-all duration-700 ${
+              className={`group cursor-pointer transition-all duration-700 ${
                 isVisible ? "opacity-100 translate-y-0" : "opacity-0 translate-y-12"
               }`}
               style={{ transitionDelay: `${(index + 1) * 150}ms` }}
+              onClick={() => onProjectClick(project)}
             >
-              <ProjectCard
-                title={project.title}
-                category={project.category}
-                image={project.image}
-                slug={project.slug}
-                aspectRatio={index === 0 ? "landscape" : "portrait"}
-              />
+              {/* Project Card */}
+              <div className="relative overflow-hidden bg-muted/5">
+                <div className="overflow-hidden">
+                  <img
+                    src={project.image}
+                    alt={project.title}
+                    className="w-full h-auto object-contain transition-transform duration-700 group-hover:scale-105"
+                  />
+                </div>
+                
+                {/* Hover Overlay */}
+                <div className="absolute inset-0 bg-background/60 opacity-0 group-hover:opacity-100 transition-opacity duration-500 flex items-center justify-center">
+                  <div className="text-center">
+                    <p className="text-xs tracking-[0.3em] uppercase text-muted-foreground mb-2">
+                      View Collection
+                    </p>
+                    <p className="text-sm text-muted-foreground">
+                      {project.images.length} images
+                    </p>
+                  </div>
+                </div>
+              </div>
+
+              {/* Project Info */}
+              <div className="mt-6 space-y-2">
+                <p className="text-xs tracking-[0.2em] uppercase text-muted-foreground font-body">
+                  {project.category}
+                </p>
+                <h3 className="heading-sm group-hover:text-primary transition-colors duration-300">
+                  {project.title}
+                </h3>
+              </div>
             </div>
           ))}
         </div>
