@@ -242,8 +242,6 @@ const projects = [
     year: "2024",
   },
   {
-  },
-  {
     id: "digital-textile-animal-prints",
     title: "Digital Textile Design-Animal Prints",
     category: "technical",
