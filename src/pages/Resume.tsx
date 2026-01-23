@@ -19,11 +19,12 @@ const Resume = () => {
             </div>
             <a 
               href="/Ishwari-Vora-Resume.pdf" 
-              download="Ishwari-Vora-Resume.pdf"
+              target="_blank"
+              rel="noopener noreferrer"
               className={`btn-editorial flex items-center gap-3 transition-all duration-700 delay-200 ${isVisible ? "opacity-100 translate-y-0" : "opacity-0 translate-y-8"}`}
             >
               <Download size={16} />
-              Download PDF
+              View & Download PDF
             </a>
           </div>
         </div>
