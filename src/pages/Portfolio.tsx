@@ -89,6 +89,16 @@ import jaipurTextile3 from "@/assets/jaipur-textile-3.jpg";
 import jaipurTextile4 from "@/assets/jaipur-textile-4.jpg";
 import jaipurTextile5 from "@/assets/jaipur-textile-5.jpg";
 
+// Digital Textile Design-Noor-E-Ajrakh images
+import noorEAjrakh1 from "@/assets/noor-e-ajrakh-1.jpg";
+import noorEAjrakh2 from "@/assets/noor-e-ajrakh-2.jpg";
+import noorEAjrakh3 from "@/assets/noor-e-ajrakh-3.jpg";
+import noorEAjrakh4 from "@/assets/noor-e-ajrakh-4.jpg";
+import noorEAjrakh5 from "@/assets/noor-e-ajrakh-5.jpg";
+import noorEAjrakh6 from "@/assets/noor-e-ajrakh-6.jpg";
+import noorEAjrakh7 from "@/assets/noor-e-ajrakh-7.jpg";
+import noorEAjrakh8 from "@/assets/noor-e-ajrakh-8.jpg";
+
 const categories = [
   { id: "all", name: "All Work" },
   { id: "collections", name: "Collections" },
@@ -235,6 +245,23 @@ const projects = [
       jaipurTextile3,
       jaipurTextile4,
       jaipurTextile5,
+    ],
+    year: "2024",
+  },
+  {
+    id: "digital-textile-noor-e-ajrakh",
+    title: "Digital Textile Design-Noor-E-Ajrakh",
+    category: "technical",
+    coverImage: noorEAjrakh1,
+    images: [
+      noorEAjrakh1,
+      noorEAjrakh2,
+      noorEAjrakh3,
+      noorEAjrakh4,
+      noorEAjrakh5,
+      noorEAjrakh6,
+      noorEAjrakh7,
+      noorEAjrakh8,
     ],
     year: "2024",
   },
