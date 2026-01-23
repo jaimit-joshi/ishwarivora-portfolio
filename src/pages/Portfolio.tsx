@@ -203,7 +203,7 @@ const projects = [
   },
   {
     id: "levis-brand-analysis",
-    title: "Levi's Project - Brand Analysis",
+    title: "Levi's Project - Illustrations and Flats",
     category: "technical",
     coverImage: denimProject1,
     images: [
