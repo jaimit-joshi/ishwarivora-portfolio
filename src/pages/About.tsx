@@ -61,7 +61,7 @@ const About = () => {
                   Design Interests
                 </h3>
                 <div className="flex flex-wrap gap-3">
-                  {["Sustainable Fashion", "Tailoring", "Textile Innovation", "Zero-Waste Design", "Conceptual Collections", "Draping"].map(interest => <span key={interest} className="px-4 py-2 text-xs tracking-wider uppercase border border-border text-muted-foreground">
+                  {["Sustainable Fashion", "Textile Innovation", "Zero-Waste Design", "Conceptual Collections", "Draping"].map(interest => <span key={interest} className="px-4 py-2 text-xs tracking-wider uppercase border border-border text-muted-foreground">
                       {interest}
                     </span>)}
                 </div>
