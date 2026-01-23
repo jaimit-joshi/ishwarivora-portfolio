@@ -467,11 +467,11 @@ const Portfolio = () => {
               >
                 {/* Project Card */}
                 <div className="relative overflow-hidden bg-muted/5">
-                  <div className="aspect-[4/5] overflow-hidden">
+                  <div className="overflow-hidden">
                     <img
                       src={project.coverImage}
                       alt={project.title}
-                      className="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105"
+                      className="w-full h-auto object-contain transition-transform duration-700 group-hover:scale-105"
                     />
                   </div>
                   
