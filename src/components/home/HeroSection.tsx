@@ -50,11 +50,11 @@ const HeroSection = ({ heroImage }: HeroSectionProps) => {
               isLoaded ? "opacity-100 translate-y-0" : "opacity-0 translate-y-4"
             }`}
           >
-            Crafting
+            Ideas
             <br />
-            <span className="italic font-light">Tomorrow's</span>
+            <span className="italic font-light">in</span>
             <br />
-            Silhouettes
+            Making
           </h1>
 
           {/* Subtitle */}
