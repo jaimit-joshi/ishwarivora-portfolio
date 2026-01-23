@@ -82,6 +82,13 @@ import animalPrints8 from "@/assets/animal-prints-8.jpg";
 import animalPrints9 from "@/assets/animal-prints-9.jpg";
 import animalPrints10 from "@/assets/animal-prints-10.jpg";
 
+// Digital Textile Design-Jaipur images
+import jaipurTextile1 from "@/assets/jaipur-textile-1.jpg";
+import jaipurTextile2 from "@/assets/jaipur-textile-2.jpg";
+import jaipurTextile3 from "@/assets/jaipur-textile-3.jpg";
+import jaipurTextile4 from "@/assets/jaipur-textile-4.jpg";
+import jaipurTextile5 from "@/assets/jaipur-textile-5.jpg";
+
 const categories = [
   { id: "all", name: "All Work" },
   { id: "collections", name: "Collections" },
@@ -214,6 +221,20 @@ const projects = [
       animalPrints8,
       animalPrints9,
       animalPrints10,
+    ],
+    year: "2024",
+  },
+  {
+    id: "digital-textile-jaipur",
+    title: "Digital Textile Design-Jaipur",
+    category: "technical",
+    coverImage: jaipurTextile1,
+    images: [
+      jaipurTextile1,
+      jaipurTextile2,
+      jaipurTextile3,
+      jaipurTextile4,
+      jaipurTextile5,
     ],
     year: "2024",
   },
