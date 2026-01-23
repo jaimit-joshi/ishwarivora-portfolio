@@ -223,7 +223,7 @@ const projects = [
   },
   {
     id: "levis-illustrations-flats",
-    title: "Levi's Project - Illustrations and Flats",
+    title: "Levi's Project - The Trucker Jacket Tech Pack",
     category: "technical",
     coverImage: illustrationsFlats1,
     images: [
