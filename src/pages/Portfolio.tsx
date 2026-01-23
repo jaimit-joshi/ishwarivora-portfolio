@@ -24,6 +24,10 @@ import nonTextile1 from "@/assets/non-textile-1.jpg";
 import nonTextile2 from "@/assets/non-textile-2.jpg";
 import nonTextile3 from "@/assets/non-textile-3.jpg";
 
+// Bandhani Lehenga collection images
+import bandhaniLehenga1 from "@/assets/bandhani-lehenga-1.jpg";
+import bandhaniLehenga2 from "@/assets/bandhani-lehenga-2.jpg";
+
 const categories = [
   { id: "all", name: "All Work" },
   { id: "collections", name: "Collections" },
@@ -64,6 +68,14 @@ const projects = [
     category: "collections",
     coverImage: nonTextile1,
     images: [nonTextile1, nonTextile2, nonTextile3],
+    year: "2024",
+  },
+  {
+    id: "bandhani-lehenga",
+    title: "The Bandhani Lehenga",
+    category: "collections",
+    coverImage: bandhaniLehenga1,
+    images: [bandhaniLehenga1, bandhaniLehenga2],
     year: "2024",
   },
 ];
