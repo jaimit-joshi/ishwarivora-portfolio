@@ -41,6 +41,17 @@ import denimProject9 from "@/assets/denim-project-9.jpg";
 import denimProject10 from "@/assets/denim-project-10.jpg";
 import denimProject11 from "@/assets/denim-project-11.jpg";
 
+// Illustrations and Flats Project images
+import illustrationsFlats1 from "@/assets/illustrations-flats-1.jpg";
+import illustrationsFlats2 from "@/assets/illustrations-flats-2.jpg";
+import illustrationsFlats3 from "@/assets/illustrations-flats-3.jpg";
+import illustrationsFlats4 from "@/assets/illustrations-flats-4.jpg";
+import illustrationsFlats5 from "@/assets/illustrations-flats-5.jpg";
+import illustrationsFlats6 from "@/assets/illustrations-flats-6.jpg";
+import illustrationsFlats7 from "@/assets/illustrations-flats-7.jpg";
+import illustrationsFlats8 from "@/assets/illustrations-flats-8.jpg";
+import illustrationsFlats9 from "@/assets/illustrations-flats-9.jpg";
+
 const categories = [
   { id: "all", name: "All Work" },
   { id: "collections", name: "Collections" },
@@ -108,6 +119,24 @@ const projects = [
       denimProject9,
       denimProject10,
       denimProject11,
+    ],
+    year: "2024",
+  },
+  {
+    id: "levis-illustrations-flats",
+    title: "Levi's Project - Illustrations and Flats",
+    category: "technical",
+    coverImage: illustrationsFlats1,
+    images: [
+      illustrationsFlats1,
+      illustrationsFlats2,
+      illustrationsFlats3,
+      illustrationsFlats4,
+      illustrationsFlats5,
+      illustrationsFlats6,
+      illustrationsFlats7,
+      illustrationsFlats8,
+      illustrationsFlats9,
     ],
     year: "2024",
   },
