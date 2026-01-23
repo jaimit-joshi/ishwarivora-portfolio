@@ -47,16 +47,17 @@ import denimProject9 from "@/assets/denim-project-9.jpg";
 import denimProject10 from "@/assets/denim-project-10.jpg";
 import denimProject11 from "@/assets/denim-project-11.jpg";
 
-// Illustrations and Flats Project images
-import illustrationsFlats1 from "@/assets/illustrations-flats-1.jpg";
-import illustrationsFlats2 from "@/assets/illustrations-flats-2.jpg";
-import illustrationsFlats3 from "@/assets/illustrations-flats-3.jpg";
-import illustrationsFlats4 from "@/assets/illustrations-flats-4.jpg";
-import illustrationsFlats5 from "@/assets/illustrations-flats-5.jpg";
-import illustrationsFlats6 from "@/assets/illustrations-flats-6.jpg";
-import illustrationsFlats7 from "@/assets/illustrations-flats-7.jpg";
-import illustrationsFlats8 from "@/assets/illustrations-flats-8.jpg";
-import illustrationsFlats9 from "@/assets/illustrations-flats-9.jpg";
+// Trucker Jacket Tech Pack images
+import truckerJacket1 from "@/assets/trucker-jacket-1.jpg";
+import truckerJacket2 from "@/assets/trucker-jacket-2.jpg";
+import truckerJacket3 from "@/assets/trucker-jacket-3.jpg";
+import truckerJacket4 from "@/assets/trucker-jacket-4.jpg";
+import truckerJacket5 from "@/assets/trucker-jacket-5.jpg";
+import truckerJacket6 from "@/assets/trucker-jacket-6.jpg";
+import truckerJacket7 from "@/assets/trucker-jacket-7.jpg";
+import truckerJacket8 from "@/assets/trucker-jacket-8.jpg";
+import truckerJacket9 from "@/assets/trucker-jacket-9.jpg";
+import truckerJacket10 from "@/assets/trucker-jacket-10.jpg";
 
 // The Lace Jeans Tech Pack images
 import laceJeans1 from "@/assets/lace-jeans-1.jpg";
@@ -225,17 +226,18 @@ const projects = [
     id: "levis-illustrations-flats",
     title: "Levi's Project - The Trucker Jacket Tech Pack",
     category: "technical",
-    coverImage: illustrationsFlats1,
+    coverImage: truckerJacket1,
     images: [
-      illustrationsFlats1,
-      illustrationsFlats2,
-      illustrationsFlats3,
-      illustrationsFlats4,
-      illustrationsFlats5,
-      illustrationsFlats6,
-      illustrationsFlats7,
-      illustrationsFlats8,
-      illustrationsFlats9,
+      truckerJacket1,
+      truckerJacket2,
+      truckerJacket3,
+      truckerJacket4,
+      truckerJacket5,
+      truckerJacket6,
+      truckerJacket7,
+      truckerJacket8,
+      truckerJacket9,
+      truckerJacket10,
     ],
     year: "2025",
   },
