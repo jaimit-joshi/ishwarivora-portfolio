@@ -69,11 +69,11 @@ const ProjectLightbox = ({
         </div>
 
         {/* Main image container */}
-        <div className="flex items-center justify-center w-full h-full px-16 py-20">
+        <div className="flex items-center justify-center w-full h-full p-4 md:px-16 md:py-20">
           <img
             src={images[currentIndex]}
             alt={`${projectTitle} - Image ${currentIndex + 1}`}
-            className="max-w-full max-h-full object-contain transition-opacity duration-300"
+            className="max-w-full max-h-[calc(100vh-180px)] w-auto h-auto object-contain transition-opacity duration-300"
           />
         </div>
 
