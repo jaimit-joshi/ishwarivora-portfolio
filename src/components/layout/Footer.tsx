@@ -35,7 +35,7 @@ const Footer = () => {
               <a href="https://instagram.com" target="_blank" rel="noopener noreferrer" className="p-2 text-muted-foreground hover:text-foreground transition-colors duration-300" aria-label="Instagram">
                 <Instagram size={20} />
               </a>
-              <a href="https://linkedin.com" target="_blank" rel="noopener noreferrer" className="p-2 text-muted-foreground hover:text-foreground transition-colors duration-300" aria-label="LinkedIn">
+              <a href="https://www.linkedin.com/in/ishwari-vora?lipi=urn%3Ali%3Apage%3Ad_flagship3_profile_view_base_contact_details%3BlWQvL7jASWy6MrC%2FzQH8tQ%3D%3D" target="_blank" rel="noopener noreferrer" className="p-2 text-muted-foreground hover:text-foreground transition-colors duration-300" aria-label="LinkedIn">
                 <Linkedin size={20} />
               </a>
               <a href="mailto:hello@atelier.com" className="p-2 text-muted-foreground hover:text-foreground transition-colors duration-300" aria-label="Email">

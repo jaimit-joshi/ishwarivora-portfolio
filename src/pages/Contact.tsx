@@ -127,7 +127,7 @@ const Contact = () => {
                     <Instagram size={20} className="text-muted-foreground group-hover:text-primary" />
                     <span className="body-text">@style_by_ish</span>
                   </a>
-                  <a href="https://linkedin.com" target="_blank" rel="noopener noreferrer" className="flex items-center gap-4 text-foreground hover:text-primary transition-colors duration-300 group">
+                  <a href="https://www.linkedin.com/in/ishwari-vora?lipi=urn%3Ali%3Apage%3Ad_flagship3_profile_view_base_contact_details%3BlWQvL7jASWy6MrC%2FzQH8tQ%3D%3D" target="_blank" rel="noopener noreferrer" className="flex items-center gap-4 text-foreground hover:text-primary transition-colors duration-300 group">
                     <Linkedin size={20} className="text-muted-foreground group-hover:text-primary" />
                     <span className="body-text">Ishwari Vora</span>
                   </a>
