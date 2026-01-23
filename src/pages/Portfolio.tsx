@@ -123,6 +123,11 @@ import brawnyDenim2 from "@/assets/brawny-denim-2.jpg";
 import brawnyDenim3 from "@/assets/brawny-denim-3.jpg";
 import brawnyDenim4 from "@/assets/brawny-denim-4.jpg";
 
+// The Fond Princess concept images
+import fondPrincess1 from "@/assets/fond-princess-1.jpg";
+import fondPrincess2 from "@/assets/fond-princess-2.jpg";
+import fondPrincess3 from "@/assets/fond-princess-3.jpg";
+
 const categories = [
   { id: "all", name: "All Work" },
   { id: "collections", name: "Collections" },
@@ -326,6 +331,14 @@ const projects = [
     category: "concepts",
     coverImage: brawnyDenim1,
     images: [brawnyDenim1, brawnyDenim2, brawnyDenim3, brawnyDenim4],
+    year: "2024",
+  },
+  {
+    id: "fond-princess",
+    title: "The Fond Princess (Plus Size Collection)",
+    category: "concepts",
+    coverImage: fondPrincess1,
+    images: [fondPrincess1, fondPrincess2, fondPrincess3],
     year: "2024",
   },
 ];
