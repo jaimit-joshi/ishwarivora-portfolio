@@ -128,6 +128,11 @@ import fondPrincess1 from "@/assets/fond-princess-1.jpg";
 import fondPrincess2 from "@/assets/fond-princess-2.jpg";
 import fondPrincess3 from "@/assets/fond-princess-3.jpg";
 
+// The Vibe Wild concept images
+import vibeWild1 from "@/assets/vibe-wild-1.jpg";
+import vibeWild2 from "@/assets/vibe-wild-2.jpg";
+import vibeWild3 from "@/assets/vibe-wild-3.jpg";
+
 const categories = [
   { id: "all", name: "All Work" },
   { id: "collections", name: "Collections" },
@@ -339,6 +344,14 @@ const projects = [
     category: "concepts",
     coverImage: fondPrincess1,
     images: [fondPrincess1, fondPrincess2, fondPrincess3],
+    year: "2024",
+  },
+  {
+    id: "vibe-wild",
+    title: "The Vibe Wild",
+    category: "concepts",
+    coverImage: vibeWild1,
+    images: [vibeWild1, vibeWild2, vibeWild3],
     year: "2024",
   },
 ];
