@@ -1,65 +1,91 @@
 import { useState, useRef, useEffect } from "react";
 import Layout from "@/components/layout/Layout";
-import ProjectCard from "@/components/ui/ProjectCard";
+import ProjectLightbox from "@/components/ui/ProjectLightbox";
+
+// Contemporary Top collection images
 import contemporaryTop1 from "@/assets/contemporary-top-1.jpg";
 import contemporaryTop2 from "@/assets/contemporary-top-2.jpg";
 import contemporaryTop3 from "@/assets/contemporary-top-3.jpg";
 
-const categories = [{
-  id: "all",
-  name: "All Work"
-}, {
-  id: "collections",
-  name: "Collections"
-}, {
-  id: "technical",
-  name: "Technical"
-}, {
-  id: "concepts",
-  name: "Concepts"
-}, {
-  id: "illustrations",
-  name: "Illustrations"
-}];
+// Flared Skirt collection images
+import flaredSkirt1 from "@/assets/flared-skirt-1.jpg";
+import flaredSkirt2 from "@/assets/flared-skirt-2.jpg";
+import flaredSkirt3 from "@/assets/flared-skirt-3.jpg";
+import flaredSkirt4 from "@/assets/flared-skirt-4.jpg";
+import flaredSkirt5 from "@/assets/flared-skirt-5.jpg";
+import flaredSkirt6 from "@/assets/flared-skirt-6.jpg";
 
-const projects = [{
-  id: "1",
-  title: "The Contemporary Top",
-  category: "collections",
-  image: contemporaryTop3,
-  slug: "contemporary-top"
-}, {
-  id: "2",
-  title: "The Contemporary Top - Back Detail",
-  category: "technical",
-  image: contemporaryTop1,
-  slug: "contemporary-top-back"
-}, {
-  id: "3",
-  title: "The Contemporary Top - Full View",
-  category: "technical",
-  image: contemporaryTop2,
-  slug: "contemporary-top-full"
-}];
+const categories = [
+  { id: "all", name: "All Work" },
+  { id: "collections", name: "Collections" },
+  { id: "technical", name: "Technical" },
+  { id: "concepts", name: "Concepts" },
+  { id: "illustrations", name: "Illustrations" },
+];
+
+// Projects grouped by collection - each project contains multiple related images
+const projects = [
+  {
+    id: "contemporary-top",
+    title: "The Contemporary Top",
+    category: "collections",
+    coverImage: contemporaryTop3,
+    images: [contemporaryTop3, contemporaryTop1, contemporaryTop2],
+    year: "2024",
+  },
+  {
+    id: "flared-skirt",
+    title: "The Flared Skirt",
+    category: "collections",
+    coverImage: flaredSkirt1,
+    images: [flaredSkirt1, flaredSkirt2, flaredSkirt3, flaredSkirt4, flaredSkirt5, flaredSkirt6],
+    year: "2024",
+  },
+];
+
 const Portfolio = () => {
   const [activeCategory, setActiveCategory] = useState("all");
   const [isVisible, setIsVisible] = useState(false);
+  const [lightboxOpen, setLightboxOpen] = useState(false);
+  const [selectedProject, setSelectedProject] = useState<typeof projects[0] | null>(null);
   const headerRef = useRef<HTMLDivElement>(null);
+
   useEffect(() => {
     setIsVisible(true);
   }, []);
-  const filteredProjects = activeCategory === "all" ? projects : projects.filter(p => p.category === activeCategory);
-  return <Layout>
+
+  const filteredProjects =
+    activeCategory === "all"
+      ? projects
+      : projects.filter((p) => p.category === activeCategory);
+
+  const openLightbox = (project: typeof projects[0]) => {
+    setSelectedProject(project);
+    setLightboxOpen(true);
+  };
+
+  const closeLightbox = () => {
+    setLightboxOpen(false);
+    setSelectedProject(null);
+  };
+
+  return (
+    <Layout>
       {/* Hero Section */}
       <section className="pt-32 pb-16 md:pt-40 md:pb-24 bg-background">
         <div className="container-fashion">
-          <div ref={headerRef} className={`max-w-3xl transition-all duration-700 ${isVisible ? "opacity-100 translate-y-0" : "opacity-0 translate-y-8"}`}>
+          <div
+            ref={headerRef}
+            className={`max-w-3xl transition-all duration-700 ${
+              isVisible ? "opacity-100 translate-y-0" : "opacity-0 translate-y-8"
+            }`}
+          >
             <p className="text-xs tracking-[0.3em] uppercase text-primary font-body mb-4">
               Portfolio
             </p>
             <h1 className="display-heading-lg mb-6">SELECTED WORK</h1>
             <p className="body-text text-muted-foreground max-w-xl">
-              A curated collection of fashion design projects spanning collections, 
+              A curated collection of fashion design projects spanning collections,
               technical construction, concept development, and illustration work.
             </p>
           </div>
@@ -70,9 +96,19 @@ const Portfolio = () => {
       <section className="py-8 border-y border-border bg-background sticky top-20 md:top-24 z-30">
         <div className="container-fashion">
           <div className="flex flex-wrap gap-4 md:gap-8">
-            {categories.map(category => <button key={category.id} onClick={() => setActiveCategory(category.id)} className={`text-xs tracking-[0.15em] uppercase font-body transition-all duration-300 pb-1 border-b ${activeCategory === category.id ? "text-foreground border-primary" : "text-muted-foreground border-transparent hover:text-foreground"}`}>
+            {categories.map((category) => (
+              <button
+                key={category.id}
+                onClick={() => setActiveCategory(category.id)}
+                className={`text-xs tracking-[0.15em] uppercase font-body transition-all duration-300 pb-1 border-b ${
+                  activeCategory === category.id
+                    ? "text-foreground border-primary"
+                    : "text-muted-foreground border-transparent hover:text-foreground"
+                }`}
+              >
                 {category.name}
-              </button>)}
+              </button>
+            ))}
           </div>
         </div>
       </section>
@@ -80,15 +116,70 @@ const Portfolio = () => {
       {/* Projects Grid */}
       <section className="section-spacing bg-background">
         <div className="container-fashion">
-          <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8 md:gap-10">
-            {filteredProjects.map((project, index) => <div key={project.id} className={`transition-all duration-500 ${isVisible ? "opacity-100 translate-y-0" : "opacity-0 translate-y-8"}`} style={{
-            transitionDelay: `${index * 100}ms`
-          }}>
-                <ProjectCard title={project.title} category={categories.find(c => c.id === project.category)?.name || ""} image={project.image} slug={project.slug} aspectRatio={index % 3 === 0 ? "landscape" : "portrait"} />
-              </div>)}
+          <div className="grid grid-cols-1 md:grid-cols-2 gap-8 md:gap-12">
+            {filteredProjects.map((project, index) => (
+              <div
+                key={project.id}
+                className={`group cursor-pointer transition-all duration-500 ${
+                  isVisible ? "opacity-100 translate-y-0" : "opacity-0 translate-y-8"
+                }`}
+                style={{ transitionDelay: `${index * 100}ms` }}
+                onClick={() => openLightbox(project)}
+              >
+                {/* Project Card */}
+                <div className="relative overflow-hidden bg-muted/5">
+                  <div className="aspect-[4/5] overflow-hidden">
+                    <img
+                      src={project.coverImage}
+                      alt={project.title}
+                      className="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105"
+                    />
+                  </div>
+                  
+                  {/* Hover Overlay */}
+                  <div className="absolute inset-0 bg-background/60 opacity-0 group-hover:opacity-100 transition-opacity duration-500 flex items-center justify-center">
+                    <div className="text-center">
+                      <p className="text-xs tracking-[0.3em] uppercase text-muted-foreground mb-2">
+                        View Collection
+                      </p>
+                      <p className="text-sm text-muted-foreground">
+                        {project.images.length} images
+                      </p>
+                    </div>
+                  </div>
+                </div>
+
+                {/* Project Info */}
+                <div className="mt-6 space-y-2">
+                  <div className="flex items-center justify-between">
+                    <p className="text-xs tracking-[0.2em] uppercase text-muted-foreground font-body">
+                      {categories.find((c) => c.id === project.category)?.name}
+                    </p>
+                    <p className="text-xs tracking-[0.15em] text-muted-foreground font-body">
+                      {project.year}
+                    </p>
+                  </div>
+                  <h3 className="text-lg font-display tracking-wide text-foreground group-hover:text-primary transition-colors duration-300">
+                    {project.title}
+                  </h3>
+                </div>
+              </div>
+            ))}
           </div>
         </div>
       </section>
-    </Layout>;
+
+      {/* Lightbox */}
+      {selectedProject && (
+        <ProjectLightbox
+          isOpen={lightboxOpen}
+          onClose={closeLightbox}
+          images={selectedProject.images}
+          projectTitle={selectedProject.title}
+        />
+      )}
+    </Layout>
+  );
 };
+
 export default Portfolio;
