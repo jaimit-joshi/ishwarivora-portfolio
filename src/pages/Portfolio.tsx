@@ -60,17 +60,17 @@ import truckerJacket9 from "@/assets/trucker-jacket-9.jpg";
 import truckerJacket10 from "@/assets/trucker-jacket-10.jpg";
 
 // The Lace Jeans Tech Pack images
-import laceJeans1 from "@/assets/lace-jeans-1.jpg";
-import laceJeans2 from "@/assets/lace-jeans-2.jpg";
-import laceJeans3 from "@/assets/lace-jeans-3.jpg";
-import laceJeans4 from "@/assets/lace-jeans-4.jpg";
-import laceJeans5 from "@/assets/lace-jeans-5.jpg";
-import laceJeans6 from "@/assets/lace-jeans-6.jpg";
-import laceJeans7 from "@/assets/lace-jeans-7.jpg";
-import laceJeans8 from "@/assets/lace-jeans-8.jpg";
-import laceJeans9 from "@/assets/lace-jeans-9.jpg";
-import laceJeans10 from "@/assets/lace-jeans-10.jpg";
-import laceJeans11 from "@/assets/lace-jeans-11.jpg";
+import laceJeansNew1 from "@/assets/lace-jeans-new-1.jpg";
+import laceJeansNew2 from "@/assets/lace-jeans-new-2.jpg";
+import laceJeansNew3 from "@/assets/lace-jeans-new-3.jpg";
+import laceJeansNew4 from "@/assets/lace-jeans-new-4.jpg";
+import laceJeansNew5 from "@/assets/lace-jeans-new-5.jpg";
+import laceJeansNew6 from "@/assets/lace-jeans-new-6.jpg";
+import laceJeansNew7 from "@/assets/lace-jeans-new-7.jpg";
+import laceJeansNew8 from "@/assets/lace-jeans-new-8.jpg";
+import laceJeansNew9 from "@/assets/lace-jeans-new-9.jpg";
+import laceJeansNew10 from "@/assets/lace-jeans-new-10.jpg";
+import laceJeansNew11 from "@/assets/lace-jeans-new-11.jpg";
 
 // Womenswear RTW Illustrations images
 import womenswearRtw1 from "@/assets/womenswear-rtw-1.jpg";
@@ -245,19 +245,19 @@ const projects = [
     id: "levis-lace-jeans-tech-pack",
     title: "Levi's Project - The Lace Jeans Tech Pack",
     category: "technical",
-    coverImage: laceJeans1,
+    coverImage: laceJeansNew1,
     images: [
-      laceJeans1,
-      laceJeans2,
-      laceJeans3,
-      laceJeans4,
-      laceJeans5,
-      laceJeans6,
-      laceJeans7,
-      laceJeans8,
-      laceJeans9,
-      laceJeans10,
-      laceJeans11,
+      laceJeansNew1,
+      laceJeansNew2,
+      laceJeansNew3,
+      laceJeansNew4,
+      laceJeansNew5,
+      laceJeansNew6,
+      laceJeansNew7,
+      laceJeansNew8,
+      laceJeansNew9,
+      laceJeansNew10,
+      laceJeansNew11,
     ],
     year: "2025",
   },
