@@ -24,6 +24,81 @@ import nonTextile1 from "@/assets/non-textile-1.jpg";
 import nonTextile2 from "@/assets/non-textile-2.jpg";
 import nonTextile3 from "@/assets/non-textile-3.jpg";
 
+// Bandhani Lehenga collection images
+import bandhaniLehenga1 from "@/assets/bandhani-lehenga-1.jpg";
+import bandhaniLehenga2 from "@/assets/bandhani-lehenga-2.jpg";
+
+// Denim Project (Technical) collection images
+import denimProject1 from "@/assets/denim-project-1.jpg";
+import denimProject2 from "@/assets/denim-project-2.jpg";
+import denimProject3 from "@/assets/denim-project-3.jpg";
+import denimProject4 from "@/assets/denim-project-4.jpg";
+import denimProject5 from "@/assets/denim-project-5.jpg";
+import denimProject6 from "@/assets/denim-project-6.jpg";
+import denimProject7 from "@/assets/denim-project-7.jpg";
+import denimProject8 from "@/assets/denim-project-8.jpg";
+import denimProject9 from "@/assets/denim-project-9.jpg";
+import denimProject10 from "@/assets/denim-project-10.jpg";
+import denimProject11 from "@/assets/denim-project-11.jpg";
+
+// Illustrations and Flats Project images
+import illustrationsFlats1 from "@/assets/illustrations-flats-1.jpg";
+import illustrationsFlats2 from "@/assets/illustrations-flats-2.jpg";
+import illustrationsFlats3 from "@/assets/illustrations-flats-3.jpg";
+import illustrationsFlats4 from "@/assets/illustrations-flats-4.jpg";
+import illustrationsFlats5 from "@/assets/illustrations-flats-5.jpg";
+import illustrationsFlats6 from "@/assets/illustrations-flats-6.jpg";
+import illustrationsFlats7 from "@/assets/illustrations-flats-7.jpg";
+import illustrationsFlats8 from "@/assets/illustrations-flats-8.jpg";
+import illustrationsFlats9 from "@/assets/illustrations-flats-9.jpg";
+
+// The Lace Jeans Tech Pack images
+import laceJeans1 from "@/assets/lace-jeans-1.jpg";
+import laceJeans2 from "@/assets/lace-jeans-2.jpg";
+import laceJeans3 from "@/assets/lace-jeans-3.jpg";
+import laceJeans4 from "@/assets/lace-jeans-4.jpg";
+import laceJeans5 from "@/assets/lace-jeans-5.jpg";
+import laceJeans6 from "@/assets/lace-jeans-6.jpg";
+import laceJeans7 from "@/assets/lace-jeans-7.jpg";
+import laceJeans8 from "@/assets/lace-jeans-8.jpg";
+import laceJeans9 from "@/assets/lace-jeans-9.jpg";
+import laceJeans10 from "@/assets/lace-jeans-10.jpg";
+import laceJeans11 from "@/assets/lace-jeans-11.jpg";
+
+// Women's RTW Collection-Summer Collection images
+import womenswearRtw1 from "@/assets/womenswear-rtw-1.jpg";
+import womenswearRtw2 from "@/assets/womenswear-rtw-2.jpg";
+import womenswearRtw3 from "@/assets/womenswear-rtw-3.jpg";
+
+// Digital Textile Design-Animal Prints images
+import animalPrints1 from "@/assets/animal-prints-1.jpg";
+import animalPrints2 from "@/assets/animal-prints-2.jpg";
+import animalPrints3 from "@/assets/animal-prints-3.jpg";
+import animalPrints4 from "@/assets/animal-prints-4.jpg";
+import animalPrints5 from "@/assets/animal-prints-5.jpg";
+import animalPrints6 from "@/assets/animal-prints-6.jpg";
+import animalPrints7 from "@/assets/animal-prints-7.jpg";
+import animalPrints8 from "@/assets/animal-prints-8.jpg";
+import animalPrints9 from "@/assets/animal-prints-9.jpg";
+import animalPrints10 from "@/assets/animal-prints-10.jpg";
+
+// Digital Textile Design-Jaipur images
+import jaipurTextile1 from "@/assets/jaipur-textile-1.jpg";
+import jaipurTextile2 from "@/assets/jaipur-textile-2.jpg";
+import jaipurTextile3 from "@/assets/jaipur-textile-3.jpg";
+import jaipurTextile4 from "@/assets/jaipur-textile-4.jpg";
+import jaipurTextile5 from "@/assets/jaipur-textile-5.jpg";
+
+// Digital Textile Design-Noor-E-Ajrakh images
+import noorEAjrakh1 from "@/assets/noor-e-ajrakh-1.jpg";
+import noorEAjrakh2 from "@/assets/noor-e-ajrakh-2.jpg";
+import noorEAjrakh3 from "@/assets/noor-e-ajrakh-3.jpg";
+import noorEAjrakh4 from "@/assets/noor-e-ajrakh-4.jpg";
+import noorEAjrakh5 from "@/assets/noor-e-ajrakh-5.jpg";
+import noorEAjrakh6 from "@/assets/noor-e-ajrakh-6.jpg";
+import noorEAjrakh7 from "@/assets/noor-e-ajrakh-7.jpg";
+import noorEAjrakh8 from "@/assets/noor-e-ajrakh-8.jpg";
+
 const categories = [
   { id: "all", name: "All Work" },
   { id: "collections", name: "Collections" },
@@ -64,6 +139,129 @@ const projects = [
     category: "collections",
     coverImage: nonTextile1,
     images: [nonTextile1, nonTextile2, nonTextile3],
+    year: "2024",
+  },
+  {
+    id: "bandhani-lehenga",
+    title: "The Bandhani Lehenga",
+    category: "collections",
+    coverImage: bandhaniLehenga1,
+    images: [bandhaniLehenga1, bandhaniLehenga2],
+    year: "2024",
+  },
+  {
+    id: "levis-brand-analysis",
+    title: "Levi's Project - Brand Analysis",
+    category: "technical",
+    coverImage: denimProject1,
+    images: [
+      denimProject1,
+      denimProject2,
+      denimProject3,
+      denimProject4,
+      denimProject5,
+      denimProject6,
+      denimProject7,
+      denimProject8,
+      denimProject9,
+      denimProject10,
+      denimProject11,
+    ],
+    year: "2024",
+  },
+  {
+    id: "levis-illustrations-flats",
+    title: "Levi's Project - Illustrations and Flats",
+    category: "technical",
+    coverImage: illustrationsFlats1,
+    images: [
+      illustrationsFlats1,
+      illustrationsFlats2,
+      illustrationsFlats3,
+      illustrationsFlats4,
+      illustrationsFlats5,
+      illustrationsFlats6,
+      illustrationsFlats7,
+      illustrationsFlats8,
+      illustrationsFlats9,
+    ],
+    year: "2024",
+  },
+  {
+    id: "levis-lace-jeans-tech-pack",
+    title: "Levi's Project - The Lace Jeans Tech Pack",
+    category: "technical",
+    coverImage: laceJeans1,
+    images: [
+      laceJeans1,
+      laceJeans2,
+      laceJeans3,
+      laceJeans4,
+      laceJeans5,
+      laceJeans6,
+      laceJeans7,
+      laceJeans8,
+      laceJeans9,
+      laceJeans10,
+      laceJeans11,
+    ],
+    year: "2024",
+  },
+  {
+    id: "womenswear-rtw-summer",
+    title: "Women's RTW Collection-Summer Collection",
+    category: "illustrations",
+    coverImage: womenswearRtw1,
+    images: [womenswearRtw1, womenswearRtw2, womenswearRtw3],
+    year: "2024",
+  },
+  {
+    id: "digital-textile-animal-prints",
+    title: "Digital Textile Design-Animal Prints",
+    category: "technical",
+    coverImage: animalPrints1,
+    images: [
+      animalPrints1,
+      animalPrints2,
+      animalPrints3,
+      animalPrints4,
+      animalPrints5,
+      animalPrints6,
+      animalPrints7,
+      animalPrints8,
+      animalPrints9,
+      animalPrints10,
+    ],
+    year: "2024",
+  },
+  {
+    id: "digital-textile-jaipur",
+    title: "Digital Textile Design-Jaipur",
+    category: "technical",
+    coverImage: jaipurTextile1,
+    images: [
+      jaipurTextile1,
+      jaipurTextile2,
+      jaipurTextile3,
+      jaipurTextile4,
+      jaipurTextile5,
+    ],
+    year: "2024",
+  },
+  {
+    id: "digital-textile-noor-e-ajrakh",
+    title: "Digital Textile Design-Noor-E-Ajrakh",
+    category: "technical",
+    coverImage: noorEAjrakh1,
+    images: [
+      noorEAjrakh1,
+      noorEAjrakh2,
+      noorEAjrakh3,
+      noorEAjrakh4,
+      noorEAjrakh5,
+      noorEAjrakh6,
+      noorEAjrakh7,
+    ],
     year: "2024",
   },
 ];
