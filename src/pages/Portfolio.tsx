@@ -159,7 +159,7 @@ const projects = [
     category: "collections",
     coverImage: contemporaryTop3,
     images: [contemporaryTop3, contemporaryTop1, contemporaryTop2],
-    year: "2024",
+    year: "2023",
   },
   {
     id: "flared-skirt",
@@ -167,7 +167,7 @@ const projects = [
     category: "collections",
     coverImage: flaredSkirt1,
     images: [flaredSkirt1, flaredSkirt2, flaredSkirt3, flaredSkirt4, flaredSkirt5, flaredSkirt6],
-    year: "2024",
+    year: "2023",
   },
   {
     id: "geometric-garment",
@@ -183,7 +183,7 @@ const projects = [
     category: "collections",
     coverImage: nonTextile1,
     images: [nonTextile1, nonTextile2, nonTextile3],
-    year: "2024",
+    year: "2025",
   },
   {
     id: "bandhani-lehenga",
@@ -191,7 +191,7 @@ const projects = [
     category: "collections",
     coverImage: bandhaniLehenga1,
     images: [bandhaniLehenga1, bandhaniLehenga2],
-    year: "2024",
+    year: "2025",
   },
   {
     id: "block-print-dress",
@@ -199,7 +199,7 @@ const projects = [
     category: "collections",
     coverImage: blockPrintDress1,
     images: [blockPrintDress1, blockPrintDress2, blockPrintDress3, blockPrintDress4],
-    year: "2024",
+    year: "2023",
   },
   {
     id: "levis-brand-analysis",
@@ -219,7 +219,7 @@ const projects = [
       denimProject10,
       denimProject11,
     ],
-    year: "2024",
+    year: "2025",
   },
   {
     id: "levis-illustrations-flats",
@@ -237,7 +237,7 @@ const projects = [
       illustrationsFlats8,
       illustrationsFlats9,
     ],
-    year: "2024",
+    year: "2025",
   },
   {
     id: "levis-lace-jeans-tech-pack",
@@ -257,7 +257,7 @@ const projects = [
       laceJeans10,
       laceJeans11,
     ],
-    year: "2024",
+    year: "2025",
   },
   {
     id: "digital-textile-animal-prints",
@@ -346,7 +346,7 @@ const projects = [
     category: "illustrations",
     coverImage: womenswearRtw1,
     images: [womenswearRtw1, womenswearRtw2, womenswearRtw3],
-    year: "2024",
+    year: "2025",
   },
   {
     id: "womenswear-streetwear-illustrations",
@@ -354,7 +354,7 @@ const projects = [
     category: "illustrations",
     coverImage: streetwearIllus1,
     images: [streetwearIllus1, streetwearIllus2],
-    year: "2024",
+    year: "2023",
   },
   {
     id: "brawny-denim",
@@ -362,7 +362,7 @@ const projects = [
     category: "concepts",
     coverImage: brawnyDenim1,
     images: [brawnyDenim1, brawnyDenim2, brawnyDenim3, brawnyDenim4],
-    year: "2024",
+    year: "2023",
   },
   {
     id: "fond-princess",
@@ -370,7 +370,7 @@ const projects = [
     category: "concepts",
     coverImage: fondPrincess1,
     images: [fondPrincess1, fondPrincess2, fondPrincess3],
-    year: "2024",
+    year: "2023",
   },
   {
     id: "vibe-wild",
@@ -378,7 +378,7 @@ const projects = [
     category: "concepts",
     coverImage: vibeWild1,
     images: [vibeWild1, vibeWild2, vibeWild3],
-    year: "2024",
+    year: "2023",
   },
 ];
 
