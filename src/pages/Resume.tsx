@@ -1,6 +1,6 @@
 import { useEffect, useState } from "react";
-import { Download } from "lucide-react";
 import Layout from "@/components/layout/Layout";
+
 const Resume = () => {
   const [isVisible, setIsVisible] = useState(false);
   useEffect(() => {
@@ -10,22 +10,11 @@ const Resume = () => {
       {/* Hero Section */}
       <section className="pt-32 pb-16 md:pt-40 md:pb-24 bg-background">
         <div className="container-fashion">
-          <div className="flex flex-col md:flex-row md:items-end justify-between gap-6">
-            <div className={`transition-all duration-700 ${isVisible ? "opacity-100 translate-y-0" : "opacity-0 translate-y-8"}`}>
-              <p className="text-xs tracking-[0.3em] uppercase text-primary font-body mb-4">
-                Curriculum Vitae
-              </p>
-              <h1 className="display-heading-lg">Resume</h1>
-            </div>
-            <a 
-              href="/Ishwari-Vora-Resume.pdf" 
-              target="_blank"
-              rel="noopener noreferrer"
-              className={`btn-editorial flex items-center gap-3 transition-all duration-700 delay-200 ${isVisible ? "opacity-100 translate-y-0" : "opacity-0 translate-y-8"}`}
-            >
-              <Download size={16} />
-              View & Download PDF
-            </a>
+          <div className={`transition-all duration-700 ${isVisible ? "opacity-100 translate-y-0" : "opacity-0 translate-y-8"}`}>
+            <p className="text-xs tracking-[0.3em] uppercase text-primary font-body mb-4">
+              Curriculum Vitae
+            </p>
+            <h1 className="display-heading-lg">Resume</h1>
           </div>
         </div>
       </section>
