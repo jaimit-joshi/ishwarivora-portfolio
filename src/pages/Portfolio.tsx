@@ -52,6 +52,19 @@ import illustrationsFlats7 from "@/assets/illustrations-flats-7.jpg";
 import illustrationsFlats8 from "@/assets/illustrations-flats-8.jpg";
 import illustrationsFlats9 from "@/assets/illustrations-flats-9.jpg";
 
+// The Lace Jeans Tech Pack images
+import laceJeans1 from "@/assets/lace-jeans-1.jpg";
+import laceJeans2 from "@/assets/lace-jeans-2.jpg";
+import laceJeans3 from "@/assets/lace-jeans-3.jpg";
+import laceJeans4 from "@/assets/lace-jeans-4.jpg";
+import laceJeans5 from "@/assets/lace-jeans-5.jpg";
+import laceJeans6 from "@/assets/lace-jeans-6.jpg";
+import laceJeans7 from "@/assets/lace-jeans-7.jpg";
+import laceJeans8 from "@/assets/lace-jeans-8.jpg";
+import laceJeans9 from "@/assets/lace-jeans-9.jpg";
+import laceJeans10 from "@/assets/lace-jeans-10.jpg";
+import laceJeans11 from "@/assets/lace-jeans-11.jpg";
+
 const categories = [
   { id: "all", name: "All Work" },
   { id: "collections", name: "Collections" },
@@ -137,6 +150,26 @@ const projects = [
       illustrationsFlats7,
       illustrationsFlats8,
       illustrationsFlats9,
+    ],
+    year: "2024",
+  },
+  {
+    id: "levis-lace-jeans-tech-pack",
+    title: "Levi's Project - The Lace Jeans Tech Pack",
+    category: "technical",
+    coverImage: laceJeans1,
+    images: [
+      laceJeans1,
+      laceJeans2,
+      laceJeans3,
+      laceJeans4,
+      laceJeans5,
+      laceJeans6,
+      laceJeans7,
+      laceJeans8,
+      laceJeans9,
+      laceJeans10,
+      laceJeans11,
     ],
     year: "2024",
   },
