@@ -261,7 +261,6 @@ const projects = [
       noorEAjrakh5,
       noorEAjrakh6,
       noorEAjrakh7,
-      noorEAjrakh8,
     ],
     year: "2024",
   },
