@@ -54,6 +54,11 @@ import illustrationsFlats9 from "@/assets/illustrations-flats-9.jpg";
 
 // The Lace Jeans Tech Pack images
 import laceJeans1 from "@/assets/lace-jeans-1.jpg";
+
+// Women's RTW Collection-Summer Collection images
+import womenswearRtw1 from "@/assets/womenswear-rtw-1.jpg";
+import womenswearRtw2 from "@/assets/womenswear-rtw-2.jpg";
+import womenswearRtw3 from "@/assets/womenswear-rtw-3.jpg";
 import laceJeans2 from "@/assets/lace-jeans-2.jpg";
 import laceJeans3 from "@/assets/lace-jeans-3.jpg";
 import laceJeans4 from "@/assets/lace-jeans-4.jpg";
@@ -171,6 +176,14 @@ const projects = [
       laceJeans10,
       laceJeans11,
     ],
+    year: "2024",
+  },
+  {
+    id: "womenswear-rtw-summer",
+    title: "Women's RTW Collection-Summer Collection",
+    category: "illustrations",
+    coverImage: womenswearRtw1,
+    images: [womenswearRtw1, womenswearRtw2, womenswearRtw3],
     year: "2024",
   },
 ];
