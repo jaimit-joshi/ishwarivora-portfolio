@@ -1,0 +1,127 @@
+import { useState, useEffect, useCallback } from "react";
+import { Dialog, DialogContent } from "@/components/ui/dialog";
+import { ChevronLeft, ChevronRight, X } from "lucide-react";
+
+interface ProjectLightboxProps {
+  isOpen: boolean;
+  onClose: () => void;
+  images: string[];
+  projectTitle: string;
+  initialIndex?: number;
+}
+
+const ProjectLightbox = ({
+  isOpen,
+  onClose,
+  images,
+  projectTitle,
+  initialIndex = 0,
+}: ProjectLightboxProps) => {
+  const [currentIndex, setCurrentIndex] = useState(initialIndex);
+
+  useEffect(() => {
+    setCurrentIndex(initialIndex);
+  }, [initialIndex, isOpen]);
+
+  const goToPrevious = useCallback(() => {
+    setCurrentIndex((prev) => (prev === 0 ? images.length - 1 : prev - 1));
+  }, [images.length]);
+
+  const goToNext = useCallback(() => {
+    setCurrentIndex((prev) => (prev === images.length - 1 ? 0 : prev + 1));
+  }, [images.length]);
+
+  // Keyboard navigation
+  useEffect(() => {
+    const handleKeyDown = (e: KeyboardEvent) => {
+      if (!isOpen) return;
+      if (e.key === "ArrowLeft") goToPrevious();
+      if (e.key === "ArrowRight") goToNext();
+      if (e.key === "Escape") onClose();
+    };
+
+    window.addEventListener("keydown", handleKeyDown);
+    return () => window.removeEventListener("keydown", handleKeyDown);
+  }, [isOpen, goToPrevious, goToNext, onClose]);
+
+  if (!images.length) return null;
+
+  return (
+    <Dialog open={isOpen} onOpenChange={(open) => !open && onClose()}>
+      <DialogContent className="max-w-[95vw] max-h-[95vh] w-full h-full p-0 border-0 bg-background/95 backdrop-blur-sm overflow-hidden">
+        {/* Close button */}
+        <button
+          onClick={onClose}
+          className="absolute top-6 right-6 z-50 p-2 text-muted-foreground hover:text-foreground transition-colors"
+          aria-label="Close lightbox"
+        >
+          <X className="w-6 h-6" />
+        </button>
+
+        {/* Project title and counter */}
+        <div className="absolute top-6 left-6 z-50">
+          <p className="text-xs tracking-[0.3em] uppercase text-muted-foreground font-body mb-1">
+            {projectTitle}
+          </p>
+          <p className="text-xs tracking-[0.15em] text-muted-foreground font-body">
+            {currentIndex + 1} / {images.length}
+          </p>
+        </div>
+
+        {/* Main image container */}
+        <div className="flex items-center justify-center w-full h-full px-16 py-20">
+          <img
+            src={images[currentIndex]}
+            alt={`${projectTitle} - Image ${currentIndex + 1}`}
+            className="max-w-full max-h-full object-contain transition-opacity duration-300"
+          />
+        </div>
+
+        {/* Navigation arrows */}
+        {images.length > 1 && (
+          <>
+            <button
+              onClick={goToPrevious}
+              className="absolute left-4 top-1/2 -translate-y-1/2 p-3 text-muted-foreground hover:text-foreground transition-colors group"
+              aria-label="Previous image"
+            >
+              <ChevronLeft className="w-8 h-8 group-hover:-translate-x-1 transition-transform" />
+            </button>
+            <button
+              onClick={goToNext}
+              className="absolute right-4 top-1/2 -translate-y-1/2 p-3 text-muted-foreground hover:text-foreground transition-colors group"
+              aria-label="Next image"
+            >
+              <ChevronRight className="w-8 h-8 group-hover:translate-x-1 transition-transform" />
+            </button>
+          </>
+        )}
+
+        {/* Thumbnail navigation */}
+        {images.length > 1 && (
+          <div className="absolute bottom-6 left-1/2 -translate-x-1/2 flex gap-3">
+            {images.map((image, index) => (
+              <button
+                key={index}
+                onClick={() => setCurrentIndex(index)}
+                className={`w-12 h-12 overflow-hidden border transition-all duration-300 ${
+                  index === currentIndex
+                    ? "border-primary opacity-100"
+                    : "border-border opacity-50 hover:opacity-80"
+                }`}
+              >
+                <img
+                  src={image}
+                  alt={`Thumbnail ${index + 1}`}
+                  className="w-full h-full object-cover"
+                />
+              </button>
+            ))}
+          </div>
+        )}
+      </DialogContent>
+    </Dialog>
+  );
+};
+
+export default ProjectLightbox;
