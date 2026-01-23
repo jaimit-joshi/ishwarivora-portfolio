@@ -304,7 +304,7 @@ const projects = [
   {
     id: "menswear-jacket-illustration",
     title: "Menswear Jacket Illustration",
-    category: "technical",
+    category: "illustrations",
     coverImage: menswearJacket1,
     images: [
       menswearJacket1,
