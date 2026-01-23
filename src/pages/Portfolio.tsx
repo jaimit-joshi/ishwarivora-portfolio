@@ -203,7 +203,7 @@ const projects = [
   },
   {
     id: "levis-brand-analysis",
-    title: "Levi's Project - Illustrations and Flats",
+    title: "Levi's Project - The Trucker Jacket Tech Pack",
     category: "technical",
     coverImage: denimProject1,
     images: [
