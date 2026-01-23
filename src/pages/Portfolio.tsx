@@ -19,6 +19,11 @@ import flaredSkirt6 from "@/assets/flared-skirt-6.jpg";
 import geometricGarment1 from "@/assets/geometric-garment-1.jpg";
 import geometricGarment2 from "@/assets/geometric-garment-2.jpg";
 
+// Non-Textile Project collection images
+import nonTextile1 from "@/assets/non-textile-1.jpg";
+import nonTextile2 from "@/assets/non-textile-2.jpg";
+import nonTextile3 from "@/assets/non-textile-3.jpg";
+
 const categories = [
   { id: "all", name: "All Work" },
   { id: "collections", name: "Collections" },
@@ -51,6 +56,14 @@ const projects = [
     category: "collections",
     coverImage: geometricGarment1,
     images: [geometricGarment1, geometricGarment2],
+    year: "2024",
+  },
+  {
+    id: "non-textile-project",
+    title: "The Non-Textile Project",
+    category: "collections",
+    coverImage: nonTextile1,
+    images: [nonTextile1, nonTextile2, nonTextile3],
     year: "2024",
   },
 ];
