@@ -28,6 +28,12 @@ import nonTextile3 from "@/assets/non-textile-3.jpg";
 import bandhaniLehenga1 from "@/assets/bandhani-lehenga-1.jpg";
 import bandhaniLehenga2 from "@/assets/bandhani-lehenga-2.jpg";
 
+// Block Print Dress collection images
+import blockPrintDress1 from "@/assets/block-print-dress-1.jpg";
+import blockPrintDress2 from "@/assets/block-print-dress-2.jpg";
+import blockPrintDress3 from "@/assets/block-print-dress-3.jpg";
+import blockPrintDress4 from "@/assets/block-print-dress-4.jpg";
+
 // Denim Project (Technical) collection images
 import denimProject1 from "@/assets/denim-project-1.jpg";
 import denimProject2 from "@/assets/denim-project-2.jpg";
@@ -185,6 +191,14 @@ const projects = [
     category: "collections",
     coverImage: bandhaniLehenga1,
     images: [bandhaniLehenga1, bandhaniLehenga2],
+    year: "2024",
+  },
+  {
+    id: "block-print-dress",
+    title: "The Block Print Dress",
+    category: "collections",
+    coverImage: blockPrintDress1,
+    images: [blockPrintDress1, blockPrintDress2, blockPrintDress3, blockPrintDress4],
     year: "2024",
   },
   {
