@@ -28,6 +28,19 @@ import nonTextile3 from "@/assets/non-textile-3.jpg";
 import bandhaniLehenga1 from "@/assets/bandhani-lehenga-1.jpg";
 import bandhaniLehenga2 from "@/assets/bandhani-lehenga-2.jpg";
 
+// Denim Project (Technical) collection images
+import denimProject1 from "@/assets/denim-project-1.jpg";
+import denimProject2 from "@/assets/denim-project-2.jpg";
+import denimProject3 from "@/assets/denim-project-3.jpg";
+import denimProject4 from "@/assets/denim-project-4.jpg";
+import denimProject5 from "@/assets/denim-project-5.jpg";
+import denimProject6 from "@/assets/denim-project-6.jpg";
+import denimProject7 from "@/assets/denim-project-7.jpg";
+import denimProject8 from "@/assets/denim-project-8.jpg";
+import denimProject9 from "@/assets/denim-project-9.jpg";
+import denimProject10 from "@/assets/denim-project-10.jpg";
+import denimProject11 from "@/assets/denim-project-11.jpg";
+
 const categories = [
   { id: "all", name: "All Work" },
   { id: "collections", name: "Collections" },
@@ -76,6 +89,26 @@ const projects = [
     category: "collections",
     coverImage: bandhaniLehenga1,
     images: [bandhaniLehenga1, bandhaniLehenga2],
+    year: "2024",
+  },
+  {
+    id: "denim-playful-minimalism",
+    title: "Women's Denim: Playful Minimalism",
+    category: "technical",
+    coverImage: denimProject1,
+    images: [
+      denimProject1,
+      denimProject2,
+      denimProject3,
+      denimProject4,
+      denimProject5,
+      denimProject6,
+      denimProject7,
+      denimProject8,
+      denimProject9,
+      denimProject10,
+      denimProject11,
+    ],
     year: "2024",
   },
 ];
