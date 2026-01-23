@@ -17,10 +17,14 @@ const Resume = () => {
               </p>
               <h1 className="display-heading-lg">Resume</h1>
             </div>
-            <button className={`btn-editorial flex items-center gap-3 transition-all duration-700 delay-200 ${isVisible ? "opacity-100 translate-y-0" : "opacity-0 translate-y-8"}`}>
+            <a 
+              href="/Ishwari-Vora-Resume.pdf" 
+              download="Ishwari-Vora-Resume.pdf"
+              className={`btn-editorial flex items-center gap-3 transition-all duration-700 delay-200 ${isVisible ? "opacity-100 translate-y-0" : "opacity-0 translate-y-8"}`}
+            >
               <Download size={16} />
               Download PDF
-            </button>
+            </a>
           </div>
         </div>
       </section>
