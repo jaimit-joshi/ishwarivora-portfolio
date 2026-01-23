@@ -54,11 +54,6 @@ import illustrationsFlats9 from "@/assets/illustrations-flats-9.jpg";
 
 // The Lace Jeans Tech Pack images
 import laceJeans1 from "@/assets/lace-jeans-1.jpg";
-
-// Women's RTW Collection-Summer Collection images
-import womenswearRtw1 from "@/assets/womenswear-rtw-1.jpg";
-import womenswearRtw2 from "@/assets/womenswear-rtw-2.jpg";
-import womenswearRtw3 from "@/assets/womenswear-rtw-3.jpg";
 import laceJeans2 from "@/assets/lace-jeans-2.jpg";
 import laceJeans3 from "@/assets/lace-jeans-3.jpg";
 import laceJeans4 from "@/assets/lace-jeans-4.jpg";
@@ -69,6 +64,23 @@ import laceJeans8 from "@/assets/lace-jeans-8.jpg";
 import laceJeans9 from "@/assets/lace-jeans-9.jpg";
 import laceJeans10 from "@/assets/lace-jeans-10.jpg";
 import laceJeans11 from "@/assets/lace-jeans-11.jpg";
+
+// Women's RTW Collection-Summer Collection images
+import womenswearRtw1 from "@/assets/womenswear-rtw-1.jpg";
+import womenswearRtw2 from "@/assets/womenswear-rtw-2.jpg";
+import womenswearRtw3 from "@/assets/womenswear-rtw-3.jpg";
+
+// Digital Textile Design-Animal Prints images
+import animalPrints1 from "@/assets/animal-prints-1.jpg";
+import animalPrints2 from "@/assets/animal-prints-2.jpg";
+import animalPrints3 from "@/assets/animal-prints-3.jpg";
+import animalPrints4 from "@/assets/animal-prints-4.jpg";
+import animalPrints5 from "@/assets/animal-prints-5.jpg";
+import animalPrints6 from "@/assets/animal-prints-6.jpg";
+import animalPrints7 from "@/assets/animal-prints-7.jpg";
+import animalPrints8 from "@/assets/animal-prints-8.jpg";
+import animalPrints9 from "@/assets/animal-prints-9.jpg";
+import animalPrints10 from "@/assets/animal-prints-10.jpg";
 
 const categories = [
   { id: "all", name: "All Work" },
@@ -184,6 +196,25 @@ const projects = [
     category: "illustrations",
     coverImage: womenswearRtw1,
     images: [womenswearRtw1, womenswearRtw2, womenswearRtw3],
+    year: "2024",
+  },
+  {
+    id: "digital-textile-animal-prints",
+    title: "Digital Textile Design-Animal Prints",
+    category: "technical",
+    coverImage: animalPrints1,
+    images: [
+      animalPrints1,
+      animalPrints2,
+      animalPrints3,
+      animalPrints4,
+      animalPrints5,
+      animalPrints6,
+      animalPrints7,
+      animalPrints8,
+      animalPrints9,
+      animalPrints10,
+    ],
     year: "2024",
   },
 ];
