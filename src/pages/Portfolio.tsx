@@ -117,6 +117,12 @@ import menswearJacket2 from "@/assets/menswear-jacket-2.jpg";
 import menswearJacket3 from "@/assets/menswear-jacket-3.jpg";
 import menswearJacket4 from "@/assets/menswear-jacket-4.jpg";
 
+// The Brawny Denim concept images
+import brawnyDenim1 from "@/assets/brawny-denim-1.jpg";
+import brawnyDenim2 from "@/assets/brawny-denim-2.jpg";
+import brawnyDenim3 from "@/assets/brawny-denim-3.jpg";
+import brawnyDenim4 from "@/assets/brawny-denim-4.jpg";
+
 const categories = [
   { id: "all", name: "All Work" },
   { id: "collections", name: "Collections" },
@@ -312,6 +318,14 @@ const projects = [
       menswearJacket3,
       menswearJacket4,
     ],
+    year: "2024",
+  },
+  {
+    id: "brawny-denim",
+    title: "The Brawny Denim",
+    category: "concepts",
+    coverImage: brawnyDenim1,
+    images: [brawnyDenim1, brawnyDenim2, brawnyDenim3, brawnyDenim4],
     year: "2024",
   },
 ];
