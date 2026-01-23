@@ -111,6 +111,12 @@ import swimwear9 from "@/assets/swimwear-9.jpg";
 import swimwear10 from "@/assets/swimwear-10.jpg";
 import noorEAjrakh8 from "@/assets/noor-e-ajrakh-8.jpg";
 
+// Menswear Jacket Illustration images
+import menswearJacket1 from "@/assets/menswear-jacket-1.jpg";
+import menswearJacket2 from "@/assets/menswear-jacket-2.jpg";
+import menswearJacket3 from "@/assets/menswear-jacket-3.jpg";
+import menswearJacket4 from "@/assets/menswear-jacket-4.jpg";
+
 const categories = [
   { id: "all", name: "All Work" },
   { id: "collections", name: "Collections" },
@@ -292,6 +298,19 @@ const projects = [
       swimwear8,
       swimwear9,
       swimwear10,
+    ],
+    year: "2024",
+  },
+  {
+    id: "menswear-jacket-illustration",
+    title: "Menswear Jacket Illustration",
+    category: "technical",
+    coverImage: menswearJacket1,
+    images: [
+      menswearJacket1,
+      menswearJacket2,
+      menswearJacket3,
+      menswearJacket4,
     ],
     year: "2024",
   },
