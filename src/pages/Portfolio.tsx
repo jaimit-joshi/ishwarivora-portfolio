@@ -144,10 +144,50 @@ import vibeWild1 from "@/assets/vibe-wild-1.jpg";
 import vibeWild2 from "@/assets/vibe-wild-2.jpg";
 import vibeWild3 from "@/assets/vibe-wild-3.jpg";
 
+// Footwear Design - Floral Sandal
+import floralSandal1 from "@/assets/floral-sandal-1.jpg";
+import floralSandal2 from "@/assets/floral-sandal-2.jpg";
+import floralSandal3 from "@/assets/floral-sandal-3.jpg";
+import floralSandal4 from "@/assets/floral-sandal-4.jpg";
+import floralSandal5 from "@/assets/floral-sandal-5.jpg";
+import floralSandal6 from "@/assets/floral-sandal-6.jpg";
+import floralSandal7 from "@/assets/floral-sandal-7.jpg";
+import floralSandal8 from "@/assets/floral-sandal-8.jpg";
+
+// Footwear Design - Bow Sandal
+import bowSandal1 from "@/assets/bow-sandal-1.jpg";
+import bowSandal2 from "@/assets/bow-sandal-2.jpg";
+import bowSandal3 from "@/assets/bow-sandal-3.jpg";
+import bowSandal4 from "@/assets/bow-sandal-4.jpg";
+import bowSandal5 from "@/assets/bow-sandal-5.jpg";
+import bowSandal6 from "@/assets/bow-sandal-6.jpg";
+import bowSandal7 from "@/assets/bow-sandal-7.jpg";
+
+// Footwear Design - Butterfly Strap Sandal
+import butterflySandal1 from "@/assets/butterfly-sandal-1.jpg";
+import butterflySandal2 from "@/assets/butterfly-sandal-2.jpg";
+import butterflySandal3 from "@/assets/butterfly-sandal-3.jpg";
+import butterflySandal4 from "@/assets/butterfly-sandal-4.jpg";
+import butterflySandal5 from "@/assets/butterfly-sandal-5.jpg";
+import butterflySandal6 from "@/assets/butterfly-sandal-6.jpg";
+import butterflySandal7 from "@/assets/butterfly-sandal-7.jpg";
+import butterflySandal8 from "@/assets/butterfly-sandal-8.jpg";
+
+// Footwear Design - Ruffle Sandal
+import ruffleSandal1 from "@/assets/ruffle-sandal-1.jpg";
+import ruffleSandal2 from "@/assets/ruffle-sandal-2.jpg";
+import ruffleSandal3 from "@/assets/ruffle-sandal-3.jpg";
+import ruffleSandal4 from "@/assets/ruffle-sandal-4.jpg";
+import ruffleSandal5 from "@/assets/ruffle-sandal-5.jpg";
+import ruffleSandal6 from "@/assets/ruffle-sandal-6.jpg";
+import ruffleSandal7 from "@/assets/ruffle-sandal-7.jpg";
+import ruffleSandal8 from "@/assets/ruffle-sandal-8.jpg";
+
 const categories = [
   { id: "all", name: "All Work" },
   { id: "collections", name: "Collections" },
   { id: "technical", name: "Technical" },
+  { id: "footwear", name: "Footwear Design" },
   { id: "concepts", name: "Concepts" },
   { id: "illustrations", name: "Illustrations" },
 ];
@@ -381,6 +421,38 @@ const projects = [
     coverImage: vibeWild1,
     images: [vibeWild1, vibeWild2, vibeWild3],
     year: "2023",
+  },
+  {
+    id: "floral-sandal",
+    title: "The Floral Sandal",
+    category: "footwear",
+    coverImage: floralSandal1,
+    images: [floralSandal1, floralSandal2, floralSandal3, floralSandal4, floralSandal5, floralSandal6, floralSandal7, floralSandal8],
+    year: "2026",
+  },
+  {
+    id: "bow-sandal",
+    title: "The Bow Sandal",
+    category: "footwear",
+    coverImage: bowSandal1,
+    images: [bowSandal1, bowSandal2, bowSandal3, bowSandal4, bowSandal5, bowSandal6, bowSandal7],
+    year: "2026",
+  },
+  {
+    id: "butterfly-strap-sandal",
+    title: "The Butterfly Strap Sandal",
+    category: "footwear",
+    coverImage: butterflySandal1,
+    images: [butterflySandal1, butterflySandal2, butterflySandal3, butterflySandal4, butterflySandal5, butterflySandal6, butterflySandal7, butterflySandal8],
+    year: "2026",
+  },
+  {
+    id: "ruffle-sandal",
+    title: "The Ruffle Sandal",
+    category: "footwear",
+    coverImage: ruffleSandal1,
+    images: [ruffleSandal1, ruffleSandal2, ruffleSandal3, ruffleSandal4, ruffleSandal5, ruffleSandal6, ruffleSandal7, ruffleSandal8],
+    year: "2026",
   },
 ];
 
