@@ -148,6 +148,7 @@ const categories = [
   { id: "all", name: "All Work" },
   { id: "collections", name: "Collections" },
   { id: "technical", name: "Technical" },
+  { id: "footwear", name: "Footwear Design" },
   { id: "concepts", name: "Concepts" },
   { id: "illustrations", name: "Illustrations" },
 ];
