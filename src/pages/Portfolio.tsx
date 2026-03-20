@@ -421,38 +421,6 @@ const projects = [
     images: [vibeWild1, vibeWild2, vibeWild3],
     year: "2023",
   },
-  {
-    id: "floral-sandal",
-    title: "The Floral Sandal",
-    category: "footwear",
-    coverImage: floralSandal1,
-    images: [floralSandal1, floralSandal2, floralSandal3, floralSandal4, floralSandal5, floralSandal6, floralSandal7, floralSandal8],
-    year: "2026",
-  },
-  {
-    id: "bow-sandal",
-    title: "The Bow Sandal",
-    category: "footwear",
-    coverImage: bowSandal1,
-    images: [bowSandal1, bowSandal2, bowSandal3, bowSandal4, bowSandal5, bowSandal6, bowSandal7],
-    year: "2026",
-  },
-  {
-    id: "butterfly-strap-sandal",
-    title: "The Butterfly Strap Sandal",
-    category: "footwear",
-    coverImage: butterflySandal1,
-    images: [butterflySandal1, butterflySandal2, butterflySandal3, butterflySandal4, butterflySandal5, butterflySandal6, butterflySandal7, butterflySandal8],
-    year: "2026",
-  },
-  {
-    id: "ruffle-sandal",
-    title: "The Ruffle Sandal",
-    category: "footwear",
-    coverImage: ruffleSandal1,
-    images: [ruffleSandal1, ruffleSandal2, ruffleSandal3, ruffleSandal4, ruffleSandal5, ruffleSandal6, ruffleSandal7, ruffleSandal8],
-    year: "2026",
-  },
 ];
 
 const Portfolio = () => {
