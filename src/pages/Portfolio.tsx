@@ -144,44 +144,6 @@ import vibeWild1 from "@/assets/vibe-wild-1.jpg";
 import vibeWild2 from "@/assets/vibe-wild-2.jpg";
 import vibeWild3 from "@/assets/vibe-wild-3.jpg";
 
-// Footwear Design - Floral Sandal
-import floralSandal1 from "@/assets/floral-sandal-1.jpg";
-import floralSandal2 from "@/assets/floral-sandal-2.jpg";
-import floralSandal3 from "@/assets/floral-sandal-3.jpg";
-import floralSandal4 from "@/assets/floral-sandal-4.jpg";
-import floralSandal5 from "@/assets/floral-sandal-5.jpg";
-import floralSandal6 from "@/assets/floral-sandal-6.jpg";
-import floralSandal7 from "@/assets/floral-sandal-7.jpg";
-import floralSandal8 from "@/assets/floral-sandal-8.jpg";
-
-// Footwear Design - Bow Sandal
-import bowSandal1 from "@/assets/bow-sandal-1.jpg";
-import bowSandal2 from "@/assets/bow-sandal-2.jpg";
-import bowSandal3 from "@/assets/bow-sandal-3.jpg";
-import bowSandal4 from "@/assets/bow-sandal-4.jpg";
-import bowSandal5 from "@/assets/bow-sandal-5.jpg";
-import bowSandal6 from "@/assets/bow-sandal-6.jpg";
-import bowSandal7 from "@/assets/bow-sandal-7.jpg";
-
-// Footwear Design - Butterfly Strap Sandal
-import butterflySandal1 from "@/assets/butterfly-sandal-1.jpg";
-import butterflySandal2 from "@/assets/butterfly-sandal-2.jpg";
-import butterflySandal3 from "@/assets/butterfly-sandal-3.jpg";
-import butterflySandal4 from "@/assets/butterfly-sandal-4.jpg";
-import butterflySandal5 from "@/assets/butterfly-sandal-5.jpg";
-import butterflySandal6 from "@/assets/butterfly-sandal-6.jpg";
-import butterflySandal7 from "@/assets/butterfly-sandal-7.jpg";
-import butterflySandal8 from "@/assets/butterfly-sandal-8.jpg";
-
-// Footwear Design - Ruffle Sandal
-import ruffleSandal1 from "@/assets/ruffle-sandal-1.jpg";
-import ruffleSandal2 from "@/assets/ruffle-sandal-2.jpg";
-import ruffleSandal3 from "@/assets/ruffle-sandal-3.jpg";
-import ruffleSandal4 from "@/assets/ruffle-sandal-4.jpg";
-import ruffleSandal5 from "@/assets/ruffle-sandal-5.jpg";
-import ruffleSandal6 from "@/assets/ruffle-sandal-6.jpg";
-import ruffleSandal7 from "@/assets/ruffle-sandal-7.jpg";
-import ruffleSandal8 from "@/assets/ruffle-sandal-8.jpg";
 
 const categories = [
   { id: "all", name: "All Work" },
