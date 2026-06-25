@@ -176,9 +176,9 @@ const projects = [
     id: "levis-brand-analysis",
     title: "Levi's Project - Illustrations and Flats",
     category: "technical",
-    coverImage: denimProject1,
+    coverImage: denimProject2,
     images: [
-      denimProject1, denimProject2, denimProject3, denimProject4, denimProject5,
+      denimProject2, denimProject3, denimProject4, denimProject5,
       denimProject6, denimProject7, denimProject8, denimProject9, denimProject10, denimProject11,
     ],
     year: "2025",
