@@ -106,7 +106,7 @@ export const projects = [
     title: "Hive & Colony",
     category: "projects",
     coverImage: hiveColony1.url,
-    images: [hiveColony1.url, hiveColony2.url, hiveColony3.url, hiveColony4.url, hiveColony5.url, hiveColony6.url, hiveColony7.url],
+    images: [hiveColony1.url, hiveColony2.url, hiveColony3.url, hiveColony4.url, hiveColony5.url, hiveColony6.url],
     year: "",
   },
   {
