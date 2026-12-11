@@ -28,3 +28,8 @@
 
 - [x] Replace the Animal Prints collection in Projects with all five attached PDF pages.
 - [x] Verify placement and full-page navigation on desktop and mobile.
+
+# Homepage content cleanup
+
+- [x] Remove the Fashion Design Portfolio heading, featured collections, and philosophy quote and values from the homepage.
+- [x] Verify the cover and remaining links on desktop and mobile, leaving Portfolio collections unchanged.
