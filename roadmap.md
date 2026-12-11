@@ -54,3 +54,9 @@
 - [x] Remove the Resume page and all navigation and About Me links to it.
 - [x] Darken the homepage description without changing its wording or spacing.
 - [x] Verify remaining navigation and description on desktop and mobile.
+
+# Full-width homepage picture
+
+- [x] Extend only the cover photograph's background on both sides, preserving the original center.
+- [x] Fill the homepage width and verify the picture at desktop and mobile sizes.
+- [x] Remove the visible joins between the center picture and extended sides.

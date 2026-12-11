@@ -1,5 +1,7 @@
 import { useEffect, useState } from "react";
 import { Link } from "react-router-dom";
+import coverLeft from "@/assets/homepage-cover-left-blended.png.asset.json";
+import coverRight from "@/assets/homepage-cover-right-blended.png.asset.json";
 
 interface HeroSectionProps {
   heroImage: string;
@@ -17,13 +19,21 @@ const HeroSection = ({ heroImage }: HeroSectionProps) => {
       {/* Background Image */}
       <div className="absolute inset-0 z-0">
         <div className="absolute inset-0 bg-background/70 z-10" />
-        <img
-          src={heroImage}
-          alt="Fashion Design Hero"
-          className={`w-full h-full object-contain transition-all duration-1000 ${
+        <div className={`absolute inset-0 flex justify-center transition-all duration-1000 ${
             isLoaded ? "opacity-100 scale-100" : "opacity-0 scale-105"
-          }`}
-        />
+          }`}>
+          <div className="flex-1 min-w-0 h-full overflow-hidden">
+            <img src={coverLeft.url} alt="" aria-hidden="true" className="w-full h-full object-fill" />
+          </div>
+          <img
+            src={heroImage}
+            alt="Fashion Design Hero"
+            className="h-full w-auto max-w-full shrink-0 object-contain"
+          />
+          <div className="flex-1 min-w-0 h-full overflow-hidden">
+            <img src={coverRight.url} alt="" aria-hidden="true" className="w-full h-full object-fill" />
+          </div>
+        </div>
       </div>
 
       {/* Content */}
