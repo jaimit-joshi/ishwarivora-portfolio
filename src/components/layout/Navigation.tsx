@@ -1,6 +1,7 @@
 import { useState, useEffect } from "react";
 import { Link, useLocation } from "react-router-dom";
 import { Menu, X } from "lucide-react";
+import { Button } from "@/components/ui/button";
 const navLinks = [{
   name: "Home",
   path: "/"
@@ -32,25 +33,25 @@ const Navigation = () => {
     setIsOpen(false);
   }, [location]);
   return <>
-      <header className={`fixed top-0 left-0 right-0 z-50 transition-all duration-500 ${scrolled ? "bg-background/95 backdrop-blur-sm" : "bg-transparent"}`}>
+      <header className={`sticky top-0 z-50 transition-all duration-500 ${scrolled ? "bg-background/95 backdrop-blur-sm" : "bg-background"}`}>
         <nav className="container-fashion">
-          <div className="flex items-center justify-between h-20 md:h-24">
+          <div className="relative flex items-center justify-between h-20 md:h-32 md:flex-col md:justify-center md:gap-5">
             {/* Logo */}
             <Link to="/" className="relative z-50">
               <span className="font-display text-xl md:text-2xl tracking-[0.2em] uppercase text-foreground">ISHWARI VORA</span>
             </Link>
 
             {/* Desktop Navigation */}
-            <div className="hidden md:flex items-center gap-10">
+            <div className="hidden md:flex items-center gap-8">
               {navLinks.map(link => <Link key={link.path} to={link.path} className={`nav-link ${location.pathname === link.path ? "text-foreground" : ""}`}>
                   {link.name}
                 </Link>)}
             </div>
 
             {/* Mobile Menu Button */}
-            <button onClick={() => setIsOpen(!isOpen)} className="relative z-50 md:hidden p-2 text-foreground" aria-label="Toggle menu">
+            <Button variant="ghost" size="icon" onClick={() => setIsOpen(!isOpen)} className="relative z-50 md:hidden text-foreground" aria-label="Toggle menu" aria-expanded={isOpen}>
               {isOpen ? <X size={24} /> : <Menu size={24} />}
-            </button>
+            </Button>
           </div>
         </nav>
       </header>

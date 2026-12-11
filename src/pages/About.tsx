@@ -10,13 +10,13 @@ const About = () => {
   }, []);
   return <Layout>
       {/* Hero Section */}
-      <section className="pt-32 pb-16 md:pt-40 md:pb-24 bg-background">
+      <section className="pt-12 pb-10 md:pt-14 md:pb-12 bg-background">
         <div className="container-fashion">
           <div className={`transition-all duration-700 ${isVisible ? "opacity-100 translate-y-0" : "opacity-0 translate-y-8"}`}>
             <p className="text-xs tracking-[0.3em] uppercase text-primary font-body mb-4">
               About
             </p>
-            <h1 className="display-heading-lg">The Designer</h1>
+            <h1 className="display-heading-md">The Designer</h1>
           </div>
         </div>
       </section>
@@ -24,18 +24,18 @@ const About = () => {
       {/* Bio Section */}
       <section className="pb-20 md:pb-32 bg-background">
         <div className="container-fashion">
-          <div className="grid grid-cols-1 lg:grid-cols-2 gap-12 lg:gap-20 items-start">
+          <div className="grid grid-cols-1 lg:grid-cols-2 gap-10 lg:gap-16 items-start">
             {/* Image */}
             <div className={`relative transition-all duration-700 delay-200 ${isVisible ? "opacity-100 translate-y-0" : "opacity-0 translate-y-8"}`}>
-              <div className="aspect-[3/4] overflow-hidden">
-                <img src={designerPortrait} alt="Fashion Designer Portrait" className="w-full h-full object-cover" />
+              <div className="aspect-[3/4]">
+                <img src={designerPortrait} alt="Fashion Designer Portrait" className="w-full h-full object-contain" />
               </div>
               {/* Decorative Element */}
               <div className="absolute -bottom-4 -right-4 w-full h-full border border-primary/30 -z-10" />
             </div>
 
             {/* Content */}
-            <div ref={sectionRef} className={`space-y-8 lg:pt-12 transition-all duration-700 delay-400 ${isVisible ? "opacity-100 translate-y-0" : "opacity-0 translate-y-8"}`}>
+            <div ref={sectionRef} className={`space-y-8 transition-all duration-700 delay-400 ${isVisible ? "opacity-100 translate-y-0" : "opacity-0 translate-y-8"}`}>
               <div className="space-y-6">
                 <h2 className="font-display text-3xl md:text-4xl tracking-wide">Ishwari Vora</h2>
                 <p className="text-xs tracking-[0.2em] uppercase text-primary font-body">

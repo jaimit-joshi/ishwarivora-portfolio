@@ -43,13 +43,13 @@ const Contact = () => {
   };
   return <Layout>
       {/* Hero Section */}
-      <section className="pt-32 pb-16 md:pt-40 md:pb-24 bg-background">
+      <section className="pt-12 pb-10 md:pt-14 md:pb-12 bg-background">
         <div className="container-fashion">
           <div className={`max-w-3xl transition-all duration-700 ${isVisible ? "opacity-100 translate-y-0" : "opacity-0 translate-y-8"}`}>
             <p className="text-xs tracking-[0.3em] uppercase text-primary font-body mb-4">
               Contact
             </p>
-            <h1 className="display-heading-lg mb-6">Let's Connect</h1>
+            <h1 className="display-heading-md mb-6">Let's Connect</h1>
             <p className="body-text text-muted-foreground max-w-xl">
               I'm always open to discussing new opportunities, collaborations, 
               or simply connecting with fellow creatives in the fashion industry.

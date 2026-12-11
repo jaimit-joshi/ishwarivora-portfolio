@@ -1,4 +1,5 @@
 import { useState, useRef, useEffect } from "react";
+import { Button } from "@/components/ui/button";
 import Layout from "@/components/layout/Layout";
 import ProjectLightbox from "@/components/ui/ProjectLightbox";
 
@@ -353,19 +354,19 @@ const Portfolio = () => {
   return (
     <Layout>
       {/* Hero Section */}
-      <section className="pt-32 pb-16 md:pt-40 md:pb-24 bg-background">
+      <section className="pt-12 pb-10 md:pt-14 md:pb-12 bg-background">
         <div className="container-fashion">
           <div
             ref={headerRef}
-            className={`max-w-3xl transition-all duration-700 ${
+            className={`max-w-4xl mx-auto text-center transition-all duration-700 ${
               isVisible ? "opacity-100 translate-y-0" : "opacity-0 translate-y-8"
             }`}
           >
             <p className="text-xs tracking-[0.3em] uppercase text-primary font-body mb-4">
               Portfolio
             </p>
-            <h1 className="display-heading-lg mb-6">SELECTED WORK</h1>
-            <p className="body-text text-muted-foreground max-w-xl">
+            <h1 className="display-heading-md mb-5">SELECTED WORK</h1>
+            <p className="body-text text-muted-foreground max-w-xl mx-auto">
               A curated collection of fashion design projects spanning collections,
               technical construction, concept development, and illustration work.
             </p>
@@ -374,46 +375,48 @@ const Portfolio = () => {
       </section>
 
       {/* Filter Navigation */}
-      <section className="py-8 border-y border-border bg-background sticky top-20 md:top-24 z-30">
+      <section className="py-5 border-y border-border bg-background sticky top-20 md:top-32 z-30">
         <div className="container-fashion">
-          <div className="flex flex-wrap gap-4 md:gap-8">
+          <div className="flex justify-center flex-wrap gap-x-6 gap-y-3 md:gap-8">
             {categories.map((category) => (
-              <button
+              <Button
+                variant="ghost"
                 key={category.id}
                 onClick={() => setActiveCategory(category.id)}
-                className={`text-xs tracking-[0.15em] uppercase font-body transition-all duration-300 pb-1 border-b ${
+                className={`h-auto rounded-none px-0 py-1 hover:bg-transparent text-xs tracking-[0.15em] uppercase font-body transition-all duration-300 pb-1 border-b ${
                   activeCategory === category.id
                     ? "text-foreground border-primary"
                     : "text-muted-foreground border-transparent hover:text-foreground"
                 }`}
               >
                 {category.name}
-              </button>
+              </Button>
             ))}
           </div>
         </div>
       </section>
 
       {/* Projects Grid */}
-      <section className="section-spacing bg-background">
-        <div className="container-fashion">
-          <div className="grid grid-cols-1 md:grid-cols-2 gap-8 md:gap-12">
+      <section className="pt-1 pb-16 bg-background">
+        <div className="w-full">
+          <div className="grid grid-cols-1 md:grid-cols-2 gap-x-1 gap-y-10 md:gap-y-14">
             {filteredProjects.map((project, index) => (
-              <div
+              <Button
+                variant="ghost"
                 key={project.id}
-                className={`group cursor-pointer transition-all duration-500 ${
+                className={`group block h-auto w-full min-w-0 rounded-none p-0 whitespace-normal text-left hover:bg-transparent cursor-pointer transition-all duration-500 ${
                   isVisible ? "opacity-100 translate-y-0" : "opacity-0 translate-y-8"
                 }`}
                 style={{ transitionDelay: `${index * 100}ms` }}
                 onClick={() => openLightbox(project)}
               >
                 {/* Project Card */}
-                <div className="relative overflow-hidden bg-muted/5">
-                  <div className="overflow-hidden">
+                <div className="relative aspect-[4/5] overflow-hidden bg-muted/5">
+                  <div className="h-full overflow-hidden">
                     <img
                       src={project.coverImage}
                       alt={project.title}
-                      className="w-full h-auto object-contain transition-transform duration-700 group-hover:scale-105"
+                      className="w-full h-full object-contain transition-opacity duration-700"
                     />
                   </div>
                   
@@ -431,7 +434,7 @@ const Portfolio = () => {
                 </div>
 
                 {/* Project Info */}
-                <div className="mt-6 space-y-2">
+                <div className="mt-5 px-6 md:px-8 space-y-2">
                   <div className="flex items-center justify-between">
                     <p className="text-xs tracking-[0.2em] uppercase text-muted-foreground font-body">
                       {categories.find((c) => c.id === project.category)?.name}
@@ -444,7 +447,7 @@ const Portfolio = () => {
                     {project.title}
                   </h3>
                 </div>
-              </div>
+              </Button>
             ))}
           </div>
         </div>

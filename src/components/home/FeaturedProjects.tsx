@@ -1,6 +1,7 @@
 import { useRef, useEffect, useState } from "react";
 import { Link } from "react-router-dom";
 import { ArrowRight } from "lucide-react";
+import { Button } from "@/components/ui/button";
 
 interface Project {
   id: string;
@@ -43,10 +44,10 @@ const FeaturedProjects = ({ projects, onProjectClick }: FeaturedProjectsProps) =
       ref={sectionRef}
       className="section-spacing bg-background"
     >
-      <div className="container-fashion">
+      <div className="w-full">
         {/* Section Header */}
         <div
-          className={`flex flex-col md:flex-row md:items-end justify-between gap-6 mb-16 transition-all duration-700 ${
+          className={`flex flex-col md:flex-row md:items-end justify-between gap-6 mb-10 container-fashion transition-all duration-700 ${
             isVisible ? "opacity-100 translate-y-0" : "opacity-0 translate-y-8"
           }`}
         >
@@ -71,23 +72,24 @@ const FeaturedProjects = ({ projects, onProjectClick }: FeaturedProjectsProps) =
         </div>
 
         {/* Projects Grid */}
-        <div className="grid grid-cols-1 md:grid-cols-2 gap-8 md:gap-12">
+        <div className="grid grid-cols-1 md:grid-cols-2 gap-x-1 gap-y-10">
           {projects.map((project, index) => (
-            <div
+            <Button
+              variant="ghost"
               key={project.id}
-              className={`group cursor-pointer transition-all duration-700 ${
+              className={`group block h-auto w-full min-w-0 rounded-none p-0 whitespace-normal text-left hover:bg-transparent cursor-pointer transition-all duration-700 ${
                 isVisible ? "opacity-100 translate-y-0" : "opacity-0 translate-y-12"
               }`}
               style={{ transitionDelay: `${(index + 1) * 150}ms` }}
               onClick={() => onProjectClick(project)}
             >
               {/* Project Card */}
-              <div className="relative overflow-hidden bg-muted/5">
-                <div className="overflow-hidden">
+              <div className="relative aspect-[4/5] overflow-hidden bg-muted/5">
+                <div className="h-full overflow-hidden">
                   <img
                     src={project.image}
                     alt={project.title}
-                    className="w-full h-auto object-contain transition-transform duration-700 group-hover:scale-105"
+                    className="w-full h-full object-contain transition-opacity duration-700"
                   />
                 </div>
                 
@@ -105,7 +107,7 @@ const FeaturedProjects = ({ projects, onProjectClick }: FeaturedProjectsProps) =
               </div>
 
               {/* Project Info */}
-              <div className="mt-6 space-y-2">
+              <div className="mt-5 px-6 md:px-8 space-y-2">
                 <p className="text-xs tracking-[0.2em] uppercase text-muted-foreground font-body">
                   {project.category}
                 </p>
@@ -113,7 +115,7 @@ const FeaturedProjects = ({ projects, onProjectClick }: FeaturedProjectsProps) =
                   {project.title}
                 </h3>
               </div>
-            </div>
+            </Button>
           ))}
         </div>
       </div>
