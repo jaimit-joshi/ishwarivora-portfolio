@@ -1,6 +1,7 @@
 import { useState, useEffect, useCallback } from "react";
 import { Dialog, DialogContent } from "@/components/ui/dialog";
 import { ChevronLeft, ChevronRight, X } from "lucide-react";
+import { Button } from "@/components/ui/button";
 
 interface ProjectLightboxProps {
   isOpen: boolean;
@@ -50,13 +51,15 @@ const ProjectLightbox = ({
     <Dialog open={isOpen} onOpenChange={(open) => !open && onClose()}>
       <DialogContent className="max-w-[95vw] max-h-[95vh] w-full h-full p-0 border-0 bg-background/95 backdrop-blur-sm overflow-hidden">
         {/* Close button */}
-        <button
+        <Button
+          variant="ghost"
+          size="icon"
           onClick={onClose}
           className="absolute top-6 right-6 z-50 p-2 text-muted-foreground hover:text-foreground transition-colors"
           aria-label="Close lightbox"
         >
           <X className="w-6 h-6" />
-        </button>
+        </Button>
 
         {/* Project title and counter */}
         <div className="absolute top-6 left-6 z-50">
@@ -80,31 +83,38 @@ const ProjectLightbox = ({
         {/* Navigation arrows */}
         {images.length > 1 && (
           <>
-            <button
+            <Button
+              variant="ghost"
+              size="icon"
               onClick={goToPrevious}
               className="absolute left-4 top-1/2 -translate-y-1/2 p-3 text-muted-foreground hover:text-foreground transition-colors group"
               aria-label="Previous image"
             >
               <ChevronLeft className="w-8 h-8 group-hover:-translate-x-1 transition-transform" />
-            </button>
-            <button
+            </Button>
+            <Button
+              variant="ghost"
+              size="icon"
               onClick={goToNext}
               className="absolute right-4 top-1/2 -translate-y-1/2 p-3 text-muted-foreground hover:text-foreground transition-colors group"
               aria-label="Next image"
             >
               <ChevronRight className="w-8 h-8 group-hover:translate-x-1 transition-transform" />
-            </button>
+            </Button>
           </>
         )}
 
         {/* Thumbnail navigation */}
         {images.length > 1 && (
-          <div className="absolute bottom-6 left-1/2 -translate-x-1/2 flex gap-3">
+          <div className="absolute bottom-6 left-1/2 -translate-x-1/2 flex max-w-[calc(100%-2rem)] gap-3 overflow-x-auto py-1">
             {images.map((image, index) => (
-              <button
+              <Button
+                variant="ghost"
+                aria-label={`View page ${index + 1}`}
+                aria-pressed={index === currentIndex}
                 key={index}
                 onClick={() => setCurrentIndex(index)}
-                className={`w-12 h-12 overflow-hidden border transition-all duration-300 ${
+                className={`w-12 h-12 shrink-0 rounded-none p-0 overflow-hidden border transition-all duration-300 ${
                   index === currentIndex
                     ? "border-primary opacity-100"
                     : "border-border opacity-50 hover:opacity-80"
@@ -113,9 +123,9 @@ const ProjectLightbox = ({
                 <img
                   src={image}
                   alt={`Thumbnail ${index + 1}`}
-                  className="w-full h-full object-cover"
+                  className="w-full h-full object-contain"
                 />
-              </button>
+              </Button>
             ))}
           </div>
         )}

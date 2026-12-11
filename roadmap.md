@@ -18,3 +18,8 @@
 
 - [x] Switch shared colors to a light editorial palette without changing wording or layout.
 - [x] Verify all pages and collection viewing on desktop and mobile.
+
+# Uploaded Projects
+
+- [x] Add all pages of Safar, Bridal, Hive & Colony, and Levi's as four Projects collections.
+- [x] Verify full-page viewing and navigation on desktop and mobile without changing Sewing.

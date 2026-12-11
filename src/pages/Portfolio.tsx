@@ -35,6 +35,47 @@ import blockPrintDress2 from "@/assets/block-print-dress-2.jpg";
 import blockPrintDress3 from "@/assets/block-print-dress-3.jpg";
 import blockPrintDress4 from "@/assets/block-print-dress-4.jpg";
 
+// Uploaded PDF pages, kept in their original order.
+import safar1 from "@/assets/safar-page-1.jpg.asset.json";
+import safar2 from "@/assets/safar-page-2.jpg.asset.json";
+import safar3 from "@/assets/safar-page-3.jpg.asset.json";
+import safar4 from "@/assets/safar-page-4.jpg.asset.json";
+import safar5 from "@/assets/safar-page-5.jpg.asset.json";
+import safar6 from "@/assets/safar-page-6.jpg.asset.json";
+import safar7 from "@/assets/safar-page-7.jpg.asset.json";
+import safar8 from "@/assets/safar-page-8.jpg.asset.json";
+import safar9 from "@/assets/safar-page-9.jpg.asset.json";
+import safar10 from "@/assets/safar-page-10.jpg.asset.json";
+import safar11 from "@/assets/safar-page-11.jpg.asset.json";
+import safar12 from "@/assets/safar-page-12.jpg.asset.json";
+import bridal1 from "@/assets/bridal-page-1.jpg.asset.json";
+import bridal2 from "@/assets/bridal-page-2.jpg.asset.json";
+import bridal3 from "@/assets/bridal-page-3.jpg.asset.json";
+import bridal4 from "@/assets/bridal-page-4.jpg.asset.json";
+import bridal5 from "@/assets/bridal-page-5.jpg.asset.json";
+import bridal6 from "@/assets/bridal-page-6.jpg.asset.json";
+import hiveColony1 from "@/assets/hive-colony-page-1.jpg.asset.json";
+import hiveColony2 from "@/assets/hive-colony-page-2.jpg.asset.json";
+import hiveColony3 from "@/assets/hive-colony-page-3.jpg.asset.json";
+import hiveColony4 from "@/assets/hive-colony-page-4.jpg.asset.json";
+import hiveColony5 from "@/assets/hive-colony-page-5.jpg.asset.json";
+import hiveColony6 from "@/assets/hive-colony-page-6.jpg.asset.json";
+import hiveColony7 from "@/assets/hive-colony-page-7.jpg.asset.json";
+import levisFinal1 from "@/assets/levis-final-page-1.jpg.asset.json";
+import levisFinal2 from "@/assets/levis-final-page-2.jpg.asset.json";
+import levisFinal3 from "@/assets/levis-final-page-3.jpg.asset.json";
+import levisFinal4 from "@/assets/levis-final-page-4.jpg.asset.json";
+import levisFinal5 from "@/assets/levis-final-page-5.jpg.asset.json";
+import levisFinal6 from "@/assets/levis-final-page-6.jpg.asset.json";
+import levisFinal7 from "@/assets/levis-final-page-7.jpg.asset.json";
+import levisFinal8 from "@/assets/levis-final-page-8.jpg.asset.json";
+import levisFinal9 from "@/assets/levis-final-page-9.jpg.asset.json";
+import levisFinal10 from "@/assets/levis-final-page-10.jpg.asset.json";
+import levisFinal11 from "@/assets/levis-final-page-11.jpg.asset.json";
+import levisFinal12 from "@/assets/levis-final-page-12.jpg.asset.json";
+import levisFinal13 from "@/assets/levis-final-page-13.jpg.asset.json";
+import levisFinal14 from "@/assets/levis-final-page-14.jpg.asset.json";
+
 export const categories = [
   { id: "projects", name: "Projects" },
   { id: "sewing", name: "Sewing" },
@@ -42,6 +83,38 @@ export const categories = [
 
 // Projects grouped by collection - each project contains multiple related images
 export const projects = [
+  {
+    id: "safar",
+    title: "Safar",
+    category: "projects",
+    coverImage: safar1.url,
+    images: [safar1.url, safar2.url, safar3.url, safar4.url, safar5.url, safar6.url, safar7.url, safar8.url, safar9.url, safar10.url, safar11.url, safar12.url],
+    year: "",
+  },
+  {
+    id: "bridal",
+    title: "Rajsi - The Bridal Project",
+    category: "projects",
+    coverImage: bridal1.url,
+    images: [bridal1.url, bridal2.url, bridal3.url, bridal4.url, bridal5.url, bridal6.url],
+    year: "",
+  },
+  {
+    id: "hive-colony",
+    title: "Hive & Colony",
+    category: "projects",
+    coverImage: hiveColony1.url,
+    images: [hiveColony1.url, hiveColony2.url, hiveColony3.url, hiveColony4.url, hiveColony5.url, hiveColony6.url, hiveColony7.url],
+    year: "",
+  },
+  {
+    id: "levis-final",
+    title: "Levi's - Form in Blue",
+    category: "projects",
+    coverImage: levisFinal1.url,
+    images: [levisFinal1.url, levisFinal2.url, levisFinal3.url, levisFinal4.url, levisFinal5.url, levisFinal6.url, levisFinal7.url, levisFinal8.url, levisFinal9.url, levisFinal10.url, levisFinal11.url, levisFinal12.url, levisFinal13.url, levisFinal14.url],
+    year: "",
+  },
   // 2025
   {
     id: "non-textile-project",
