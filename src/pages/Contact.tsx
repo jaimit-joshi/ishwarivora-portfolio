@@ -110,7 +110,7 @@ const Contact = () => {
                   Direct Contact
                 </h3>
                 <div className="space-y-4">
-                  <a href="mailto:alexandra@atelier.com" className="flex items-center gap-4 text-foreground hover:text-primary transition-colors duration-300 group">
+                  <a href="mailto:vora.ishwari.11@gmail.com" className="flex items-center gap-4 text-foreground hover:text-primary transition-colors duration-300 group">
                     <Mail size={20} className="text-muted-foreground group-hover:text-primary" />
                     <span className="body-text">vora.ishwari.11@gmail.com</span>
                   </a>
@@ -123,13 +123,13 @@ const Contact = () => {
                   Social
                 </h3>
                 <div className="space-y-4">
-                  <a href="https://instagram.com" target="_blank" rel="noopener noreferrer" className="flex items-center gap-4 text-foreground hover:text-primary transition-colors duration-300 group">
-                    <Instagram size={20} className="text-muted-foreground group-hover:text-primary" />
-                    <span className="body-text">@style_by_ish</span>
-                  </a>
-                  <a href="https://www.linkedin.com/in/ishwari-vora?lipi=urn%3Ali%3Apage%3Ad_flagship3_profile_view_base_contact_details%3BlWQvL7jASWy6MrC%2FzQH8tQ%3D%3D" target="_blank" rel="noopener noreferrer" className="flex items-center gap-4 text-foreground hover:text-primary transition-colors duration-300 group">
+                  <a href="https://www.linkedin.com/in/ishwari-vora" target="_blank" rel="noopener noreferrer" className="flex items-center gap-4 text-foreground hover:text-primary transition-colors duration-300 group">
                     <Linkedin size={20} className="text-muted-foreground group-hover:text-primary" />
                     <span className="body-text">Ishwari Vora</span>
+                  </a>
+                  <a href="https://www.instagram.com/style_by_ish?lqvp=MXNwaXpzM3NleXd0MA%3D%3D&utm_source=qr" target="_blank" rel="noopener noreferrer" className="flex items-center gap-4 text-foreground hover:text-primary transition-colors duration-300 group">
+                    <Instagram size={20} className="text-muted-foreground group-hover:text-primary" />
+                    <span className="body-text">@style_by_ish</span>
                   </a>
                 </div>
               </div>
