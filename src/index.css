@@ -8,50 +8,50 @@
   :root {
     /* Light Editorial Color Palette */
     color-scheme: light;
-    --background: 34 28% 89%;
+    --background: 34 28% 85%;
     --foreground: 20 8% 14%;
 
-    --card: 34 30% 91%;
+    --card: 34 30% 87%;
     --card-foreground: 20 8% 14%;
 
-    --popover: 34 30% 91%;
+    --popover: 34 30% 87%;
     --popover-foreground: 20 8% 14%;
 
     /* Champagne/Gold Accent */
     --primary: 38 36% 36%;
     --primary-foreground: 34 30% 94%;
 
-    --secondary: 32 23% 85%;
+    --secondary: 32 23% 81%;
     --secondary-foreground: 20 8% 18%;
 
-    --muted: 32 20% 84%;
+    --muted: 32 20% 80%;
     --muted-foreground: 24 8% 36%;
 
-    --accent: 34 27% 81%;
+    --accent: 34 27% 77%;
     --accent-foreground: 20 8% 18%;
 
     --destructive: 0 62% 50%;
     --destructive-foreground: 40 20% 92%;
 
-    --border: 30 16% 74%;
-    --input: 30 16% 74%;
+    --border: 30 16% 70%;
+    --input: 30 16% 70%;
     --ring: 38 36% 36%;
 
     --radius: 0px;
 
     /* Custom Fashion Variables */
-    --cream: 34 30% 91%;
+    --cream: 34 30% 87%;
     --warm-gray: 20 5% 45%;
     --charcoal: 20 10% 12%;
     --espresso: 20 15% 6%;
 
-    --sidebar-background: 34 28% 89%;
+    --sidebar-background: 34 28% 85%;
     --sidebar-foreground: 20 8% 14%;
     --sidebar-primary: 38 36% 36%;
     --sidebar-primary-foreground: 34 30% 94%;
-    --sidebar-accent: 32 23% 85%;
+    --sidebar-accent: 32 23% 81%;
     --sidebar-accent-foreground: 20 8% 18%;
-    --sidebar-border: 30 16% 74%;
+    --sidebar-border: 30 16% 70%;
     --sidebar-ring: 38 36% 36%;
   }
 
