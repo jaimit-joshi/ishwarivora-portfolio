@@ -3,3 +3,8 @@
 - [x] Locate and inspect the exact fashion portfolio reference.
 - [x] Adapt centered navigation, gallery placement, and page spacing without changing colors or wording.
 - [x] Verify desktop/mobile layout and collection viewing.
+
+# Portfolio sections
+
+- [x] Replace the old categories with Projects and Sewing, retaining all work and related images.
+- [x] Verify both sections and collection viewing.

@@ -146,21 +146,18 @@ import vibeWild2 from "@/assets/vibe-wild-2.jpg";
 import vibeWild3 from "@/assets/vibe-wild-3.jpg";
 
 
-const categories = [
-  { id: "all", name: "All Work" },
-  { id: "collections", name: "Collections" },
-  { id: "technical", name: "Technical" },
-  { id: "concepts", name: "Concepts" },
-  { id: "illustrations", name: "Illustrations" },
+export const categories = [
+  { id: "projects", name: "Projects" },
+  { id: "sewing", name: "Sewing" },
 ];
 
 // Projects grouped by collection - each project contains multiple related images
-const projects = [
+export const projects = [
   // 2025
   {
     id: "non-textile-project",
     title: "The Non-Textile Project",
-    category: "collections",
+    category: "sewing",
     coverImage: nonTextile1,
     images: [nonTextile1, nonTextile2, nonTextile3],
     year: "2025",
@@ -168,7 +165,7 @@ const projects = [
   {
     id: "bandhani-lehenga",
     title: "The Bandhani Lehenga",
-    category: "collections",
+    category: "sewing",
     coverImage: bandhaniLehenga1,
     images: [bandhaniLehenga1, bandhaniLehenga2],
     year: "2025",
@@ -176,7 +173,7 @@ const projects = [
   {
     id: "levis-brand-analysis",
     title: "Levi's Project - Illustrations and Flats",
-    category: "technical",
+    category: "projects",
     coverImage: denimProject2,
     images: [
       denimProject2, denimProject3, denimProject4, denimProject5,
@@ -187,7 +184,7 @@ const projects = [
   {
     id: "levis-illustrations-flats",
     title: "Levi's Project - The Trucker Jacket Tech Pack",
-    category: "technical",
+    category: "projects",
     coverImage: truckerJacket1,
     images: [
       truckerJacket1, truckerJacket2, truckerJacket3, truckerJacket4, truckerJacket5,
@@ -198,7 +195,7 @@ const projects = [
   {
     id: "levis-lace-jeans-tech-pack",
     title: "Levi's Project - The Lace Jeans Tech Pack",
-    category: "technical",
+    category: "projects",
     coverImage: laceJeansNew1,
     images: [
       laceJeansNew1, laceJeansNew2, laceJeansNew3, laceJeansNew4, laceJeansNew5,
@@ -209,7 +206,7 @@ const projects = [
   {
     id: "womenswear-rtw-illustrations",
     title: "Womenswear RTW Illustrations",
-    category: "illustrations",
+    category: "projects",
     coverImage: womenswearRtw1,
     images: [womenswearRtw1, womenswearRtw2, womenswearRtw3],
     year: "2025",
@@ -218,7 +215,7 @@ const projects = [
   {
     id: "geometric-garment",
     title: "The Geometric Garment",
-    category: "collections",
+    category: "sewing",
     coverImage: geometricGarment1,
     images: [geometricGarment1, geometricGarment2],
     year: "2024",
@@ -226,7 +223,7 @@ const projects = [
   {
     id: "digital-textile-animal-prints",
     title: "Digital Textile Design-Animal Prints",
-    category: "technical",
+    category: "projects",
     coverImage: animalPrints1,
     images: [
       animalPrints1, animalPrints2, animalPrints3, animalPrints4, animalPrints5,
@@ -237,7 +234,7 @@ const projects = [
   {
     id: "digital-textile-jaipur",
     title: "Digital Textile Design-Jaipur",
-    category: "technical",
+    category: "projects",
     coverImage: jaipurTextile1,
     images: [jaipurTextile1, jaipurTextile2, jaipurTextile3, jaipurTextile4, jaipurTextile5],
     year: "2024",
@@ -245,7 +242,7 @@ const projects = [
   {
     id: "digital-textile-noor-e-ajrakh",
     title: "Digital Textile Design-Noor-E-Ajrakh",
-    category: "technical",
+    category: "projects",
     coverImage: noorEAjrakh1,
     images: [noorEAjrakh1, noorEAjrakh2, noorEAjrakh3, noorEAjrakh4, noorEAjrakh5, noorEAjrakh6, noorEAjrakh7],
     year: "2024",
@@ -253,7 +250,7 @@ const projects = [
   {
     id: "digital-textile-swimwear",
     title: "Digital Textile Design-Swimwear",
-    category: "technical",
+    category: "projects",
     coverImage: swimwear1,
     images: [swimwear1, swimwear2, swimwear3, swimwear4, swimwear5, swimwear6, swimwear7, swimwear8, swimwear9, swimwear10],
     year: "2024",
@@ -261,7 +258,7 @@ const projects = [
   {
     id: "menswear-jacket-illustration",
     title: "Menswear Jacket Illustration",
-    category: "illustrations",
+    category: "projects",
     coverImage: menswearJacket1,
     images: [menswearJacket1, menswearJacket2, menswearJacket3, menswearJacket4],
     year: "2024",
@@ -270,7 +267,7 @@ const projects = [
   {
     id: "contemporary-top",
     title: "The Contemporary Top",
-    category: "collections",
+    category: "sewing",
     coverImage: contemporaryTop3,
     images: [contemporaryTop3, contemporaryTop1, contemporaryTop2],
     year: "2023",
@@ -278,7 +275,7 @@ const projects = [
   {
     id: "flared-skirt",
     title: "The Flared Skirt",
-    category: "collections",
+    category: "sewing",
     coverImage: flaredSkirt1,
     images: [flaredSkirt1, flaredSkirt2, flaredSkirt3, flaredSkirt4, flaredSkirt5, flaredSkirt6],
     year: "2023",
@@ -286,7 +283,7 @@ const projects = [
   {
     id: "block-print-dress",
     title: "The Block Print Dress",
-    category: "collections",
+    category: "sewing",
     coverImage: blockPrintDress1,
     images: [blockPrintDress1, blockPrintDress2, blockPrintDress3, blockPrintDress4],
     year: "2023",
@@ -294,7 +291,7 @@ const projects = [
   {
     id: "womenswear-streetwear-illustrations",
     title: "Womenswear Streetwear Illustrations",
-    category: "illustrations",
+    category: "projects",
     coverImage: streetwearIllus1,
     images: [streetwearIllus1, streetwearIllus2],
     year: "2023",
@@ -302,7 +299,7 @@ const projects = [
   {
     id: "brawny-denim",
     title: "The Brawny Denim",
-    category: "concepts",
+    category: "projects",
     coverImage: brawnyDenim1,
     images: [brawnyDenim1, brawnyDenim2, brawnyDenim3, brawnyDenim4],
     year: "2023",
@@ -310,7 +307,7 @@ const projects = [
   {
     id: "fond-princess",
     title: "The Fond Princess (Plus Size Collection)",
-    category: "concepts",
+    category: "projects",
     coverImage: fondPrincess1,
     images: [fondPrincess1, fondPrincess2, fondPrincess3],
     year: "2023",
@@ -318,7 +315,7 @@ const projects = [
   {
     id: "vibe-wild",
     title: "The Vibe Wild",
-    category: "concepts",
+    category: "projects",
     coverImage: vibeWild1,
     images: [vibeWild1, vibeWild2, vibeWild3],
     year: "2023",
@@ -326,7 +323,7 @@ const projects = [
 ];
 
 const Portfolio = () => {
-  const [activeCategory, setActiveCategory] = useState("all");
+  const [activeCategory, setActiveCategory] = useState("projects");
   const [isVisible, setIsVisible] = useState(false);
   const [lightboxOpen, setLightboxOpen] = useState(false);
   const [selectedProject, setSelectedProject] = useState<typeof projects[0] | null>(null);
@@ -336,10 +333,7 @@ const Portfolio = () => {
     setIsVisible(true);
   }, []);
 
-  const filteredProjects =
-    activeCategory === "all"
-      ? projects
-      : projects.filter((p) => p.category === activeCategory);
+  const filteredProjects = projects.filter((p) => p.category === activeCategory);
 
   const openLightbox = (project: typeof projects[0]) => {
     setSelectedProject(project);
@@ -383,6 +377,7 @@ const Portfolio = () => {
                 variant="ghost"
                 key={category.id}
                 onClick={() => setActiveCategory(category.id)}
+                aria-pressed={activeCategory === category.id}
                 className={`h-auto rounded-none px-0 py-1 hover:bg-transparent text-xs tracking-[0.15em] uppercase font-body transition-all duration-300 pb-1 border-b ${
                   activeCategory === category.id
                     ? "text-foreground border-primary"
