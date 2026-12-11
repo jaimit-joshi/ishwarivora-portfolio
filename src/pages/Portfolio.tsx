@@ -1,7 +1,7 @@
 import { useState, useRef, useEffect } from "react";
 import { Button } from "@/components/ui/button";
 import Layout from "@/components/layout/Layout";
-import ProjectLightbox from "@/components/ui/ProjectLightbox";
+import ProjectLightbox, { type ImageLinkArea } from "@/components/ui/ProjectLightbox";
 
 // Contemporary Top collection images
 import contemporaryTop1 from "@/assets/contemporary-top-1.jpg";
@@ -170,6 +170,28 @@ export const projects = [
   },
 ];
 
+// Clickable areas on specific collection pages, keyed by the page image.
+export const imageLinks: Record<string, ImageLinkArea[]> = {
+  [levisFinal13.url]: [
+    {
+      href: "https://drive.google.com/file/d/1PvAQDgpG9yGHHUwLPcweoGFEtrCLnDIp/view?usp=sharing",
+      label: "Open Jeans tech pack file",
+      left: 37.8,
+      top: 39.5,
+      width: 27.4,
+      height: 7.3,
+    },
+    {
+      href: "https://drive.google.com/file/d/1XVguqeYCar28QNbCQoLpmE2s4QA-lXrK/view?usp=sharing",
+      label: "Open Jacket tech pack file",
+      left: 40.2,
+      top: 56,
+      width: 27.5,
+      height: 7.3,
+    },
+  ],
+};
+
 const Portfolio = () => {
   const [activeCategory, setActiveCategory] = useState("projects");
   const [isVisible, setIsVisible] = useState(false);
@@ -300,6 +322,7 @@ const Portfolio = () => {
           onClose={closeLightbox}
           images={selectedProject.images}
           projectTitle={selectedProject.title}
+          imageLinks={imageLinks}
         />
       )}
     </Layout>

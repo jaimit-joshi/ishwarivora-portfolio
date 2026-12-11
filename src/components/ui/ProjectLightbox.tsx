@@ -3,12 +3,24 @@ import { Dialog, DialogContent } from "@/components/ui/dialog";
 import { ChevronLeft, ChevronRight, X } from "lucide-react";
 import { Button } from "@/components/ui/button";
 
+export interface ImageLinkArea {
+  href: string;
+  label: string;
+  /** Position and size as percentages of the rendered image. */
+  left: number;
+  top: number;
+  width: number;
+  height: number;
+}
+
 interface ProjectLightboxProps {
   isOpen: boolean;
   onClose: () => void;
   images: string[];
   projectTitle: string;
   initialIndex?: number;
+  /** Clickable areas for specific pages, keyed by image URL. */
+  imageLinks?: Record<string, ImageLinkArea[]>;
 }
 
 const ProjectLightbox = ({
@@ -17,6 +29,7 @@ const ProjectLightbox = ({
   images,
   projectTitle,
   initialIndex = 0,
+  imageLinks,
 }: ProjectLightboxProps) => {
   const [currentIndex, setCurrentIndex] = useState(initialIndex);
 
@@ -47,6 +60,8 @@ const ProjectLightbox = ({
 
   if (!images.length) return null;
 
+  const currentLinks = imageLinks?.[images[currentIndex]];
+
   return (
     <Dialog open={isOpen} onOpenChange={(open) => !open && onClose()}>
       <DialogContent className="max-w-[95vw] max-h-[95vh] w-full h-full p-0 border-0 bg-background/95 backdrop-blur-sm overflow-hidden">
@@ -73,11 +88,39 @@ const ProjectLightbox = ({
 
         {/* Main image container */}
         <div className="flex items-center justify-center w-full h-full p-4 md:px-16 md:py-20">
-          <img
-            src={images[currentIndex]}
-            alt={`${projectTitle} - Image ${currentIndex + 1}`}
-            className="max-w-full max-h-[calc(100vh-180px)] w-auto h-auto object-contain transition-opacity duration-300"
-          />
+          {currentLinks?.length ? (
+            // Wrapper shrinks to the rendered image so percentage link areas line up with it.
+            <div className="relative max-w-full">
+              <img
+                src={images[currentIndex]}
+                alt={`${projectTitle} - Image ${currentIndex + 1}`}
+                className="block max-w-full max-h-[calc(100vh-180px)] w-auto h-auto object-contain transition-opacity duration-300"
+              />
+              {currentLinks.map((link) => (
+                <a
+                  key={link.href}
+                  href={link.href}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  aria-label={link.label}
+                  onClick={(e) => e.stopPropagation()}
+                  className="absolute z-10 block cursor-pointer"
+                  style={{
+                    left: `${link.left}%`,
+                    top: `${link.top}%`,
+                    width: `${link.width}%`,
+                    height: `${link.height}%`,
+                  }}
+                />
+              ))}
+            </div>
+          ) : (
+            <img
+              src={images[currentIndex]}
+              alt={`${projectTitle} - Image ${currentIndex + 1}`}
+              className="max-w-full max-h-[calc(100vh-180px)] w-auto h-auto object-contain transition-opacity duration-300"
+            />
+          )}
         </div>
 
         {/* Navigation arrows */}
