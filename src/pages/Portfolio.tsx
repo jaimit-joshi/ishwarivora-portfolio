@@ -119,7 +119,7 @@ export const projects = [
   {
     id: "non-textile-project",
     title: "The Non-Textile Project",
-    category: "sewing",
+    category: "projects",
     coverImage: nonTextile1,
     images: [nonTextile1, nonTextile2, nonTextile3],
     year: "2025",
@@ -272,8 +272,8 @@ const Portfolio = () => {
                       src={project.coverImage}
                       alt={project.title}
                       className={`w-full object-contain transition-opacity duration-700 ${project.category === "sewing" ? "h-full" : "h-auto"}`}
-                      width={project.category === "projects" ? (project.id === "safar" ? 2000 : 1572) : undefined}
-                      height={project.category === "projects" ? (project.id === "safar" ? 1125 : 2000) : undefined}
+                      width={project.category === "projects" && project.id !== "non-textile-project" ? (project.id === "safar" ? 2000 : 1572) : undefined}
+                      height={project.category === "projects" && project.id !== "non-textile-project" ? (project.id === "safar" ? 1125 : 2000) : undefined}
                     />
                   </div>
                   
