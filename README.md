@@ -1,73 +1,145 @@
-# Welcome to your Lovable project
+# Dark Muse Portfolio
 
-## Project info
+Create a professional fashion design portfolio website for a junior fashion design student.
+The website should feel elegant, bold, contemporary, and editorial, similar to high-fashion brand and runway portfolios.
+Use a dark background color palette (charcoal, deep black, or dark espresso tones) with high contrast typography and clean negative space.
 
-**URL**: https://lovable.dev/projects/REPLACE_WITH_PROJECT_ID
+Overall Style & Mood
 
-## How can I edit this code?
+Dark, minimal, luxury-inspired aesthetic
 
-There are several ways of editing your application.
+Bold but refined typography (fashion-editorial style)
 
-**Use Lovable**
+Clean grid layout with strong visual hierarchy
 
-Simply visit the [Lovable Project](https://lovable.dev/projects/REPLACE_WITH_PROJECT_ID) and start prompting.
+Modern, high-end, portfolio-focused (not corporate)
 
-Changes made via Lovable will be committed automatically to this repo.
+Smooth transitions and subtle animations (hover effects, fades, scroll reveals)
 
-**Use your preferred IDE**
+Branding
 
-If you want to work locally using your own IDE, you can clone this repo and push changes. Pushed changes will also be reflected in Lovable.
+Prominently feature a logo in the header/navigation area
 
-The only requirement is having Node.js & npm installed - [install with nvm](https://github.com/nvm-sh/nvm#installing-and-updating)
+Logo should remain visible but unobtrusive
 
-Follow these steps:
+Consistent branding across all pages
+
+Website Structure & Navigation
+
+Organize the website clearly by category, with a strong emphasis on easy navigation:
+
+Home
+
+Full-screen hero section with statement text (designer identity or philosophy)
+
+Feature 1–2 strongest projects visually
+
+Minimal text, strong imagery
+
+Portfolio (Main Section)
+Organize projects category-wise, such as:
+
+Collections
+
+Individual Garments
+
+Technical / Construction Work
+
+Concept Development & Research
+
+Illustrations / Sketches (if applicable)
+
+Each project page should include:
+
+Project title
+
+Short concept description
+
+High-quality images (lookbook style, flat lays, details)
+
+Optional process or development images
+
+About
+
+Short designer bio (junior fashion design student)
+
+Design interests, inspirations, and aesthetic
+
+Academic background
+
+Resume / CV
+
+Clean, minimal layout
+
+Downloadable PDF option
+
+Contact
+
+Email
+
+Social links (Instagram, LinkedIn, Behance, etc.)
+
+Simple contact form
+
+Layout & UX
+
+Strong grid system for images
+
+Consistent spacing and alignment
+
+Images should be the primary focus
+
+Minimal text, clear headings
+
+Responsive design for desktop, tablet, and mobile
+
+Color & Typography
+
+Dark background with off-white or muted neutral text
+
+Accent color can be subtle (metallic, muted red, or soft beige)
+
+Typography should feel fashion-forward and editorial
+
+Technical Expectations
+
+Fast loading
+
+SEO-friendly structure
+
+Easy to update content later
+
+Image-optimized for portfolios
+
+Audience
+
+Fashion recruiters
+
+Design professors
+
+Internships and brand hiring teams
+
+The final website should feel confident, high-fashion, and curated, showcasing the designer’s creativity, craftsmanship, and professional potentia
+
+This project was built with [Lovable](https://lovable.dev).
+
+**Live app**: https://ishwarivora-portfolio.lovable.app
+
+## Build with Lovable
+
+Continue developing this project in the [Lovable editor](https://lovable.dev/projects/b929d165-3e62-42e6-bc1c-4048016f7e3b).
+
+- **Ship faster**: describe what you want to build and Lovable handles the code.
+- **Stay in sync**: every change made in Lovable is committed straight to this repository.
+- **Full ownership**: this code is yours. Push to `main` on GitHub and your changes sync back into Lovable, ready for your next prompt.
+
+## Development
+
+Prefer working locally? You need Node.js and npm — [install with nvm](https://github.com/nvm-sh/nvm#installing-and-updating).
 
 ```sh
-# Step 1: Clone the repository using the project's Git URL.
-git clone <YOUR_GIT_URL>
-
-# Step 2: Navigate to the project directory.
-cd <YOUR_PROJECT_NAME>
-
-# Step 3: Install the necessary dependencies.
+git clone <this-repository-url>
+cd <repository-name>
 npm i
-
-# Step 4: Start the development server with auto-reloading and an instant preview.
 npm run dev
 ```
-
-**Edit a file directly in GitHub**
-
-- Navigate to the desired file(s).
-- Click the "Edit" button (pencil icon) at the top right of the file view.
-- Make your changes and commit the changes.
-
-**Use GitHub Codespaces**
-
-- Navigate to the main page of your repository.
-- Click on the "Code" button (green button) near the top right.
-- Select the "Codespaces" tab.
-- Click on "New codespace" to launch a new Codespace environment.
-- Edit files directly within the Codespace and commit and push your changes once you're done.
-
-## What technologies are used for this project?
-
-This project is built with:
-
-- Vite
-- TypeScript
-- React
-- shadcn-ui
-- Tailwind CSS
-
-## How can I deploy this project?
-
-Simply open [Lovable](https://lovable.dev/projects/REPLACE_WITH_PROJECT_ID) and click on Share -> Publish.
-
-## Can I connect a custom domain to my Lovable project?
-
-Yes, you can!
-
-To connect a domain, navigate to Project > Settings > Domains and click Connect Domain.
-
-Read more here: [Setting up a custom domain](https://docs.lovable.dev/features/custom-domain#custom-domain)
