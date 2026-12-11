@@ -8,3 +8,8 @@
 
 - [x] Replace the old categories with Projects and Sewing, retaining all work and related images.
 - [x] Verify both sections and collection viewing.
+
+# Empty Projects
+
+- [x] Remove all entries from Projects without altering Sewing or homepage work.
+- [x] Verify Projects is empty and Sewing still opens its collections.

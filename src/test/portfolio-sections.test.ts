@@ -7,6 +7,16 @@ describe("portfolio sections", () => {
       { id: "projects", name: "Projects" },
       { id: "sewing", name: "Sewing" },
     ]);
-    expect([...new Set(projects.map((project) => project.category))].sort()).toEqual(["projects", "sewing"]);
+    expect(projects.every((project) => categories.some((category) => category.id === project.category))).toBe(true);
+  });
+  it("keeps the Projects section empty", () => {
+    expect(projects.filter((project) => project.category === "projects")).toEqual([]);
+  });
+
+  it("retains all six Sewing collections", () => {
+    expect(projects.map((project) => project.id)).toEqual([
+      "non-textile-project", "bandhani-lehenga", "geometric-garment",
+      "contemporary-top", "flared-skirt", "block-print-dress",
+    ]);
   });
 });
