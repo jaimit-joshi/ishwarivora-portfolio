@@ -238,9 +238,9 @@ const Portfolio = () => {
       </section>
 
       {/* Projects Grid */}
-      <section className="pt-1 pb-16 bg-background">
+      <section className="pt-5 pb-16 bg-background">
         <div className="w-full">
-          <div className="grid grid-cols-1 md:grid-cols-2 gap-x-1 gap-y-10 md:gap-y-14">
+          <div className="grid grid-cols-1 md:grid-cols-2 items-start gap-x-1 gap-y-6 md:gap-y-8">
             {filteredProjects.map((project, index) => (
               <Button
                 variant="ghost"
@@ -251,13 +251,29 @@ const Portfolio = () => {
                 style={{ transitionDelay: `${index * 100}ms` }}
                 onClick={() => openLightbox(project)}
               >
+                {/* Project title above the cover */}
+                <div className="mb-3 px-6 md:px-8 space-y-1">
+                  <div className="flex items-center justify-between">
+                    <p className="text-xs tracking-[0.2em] uppercase text-muted-foreground font-body">
+                      {categories.find((c) => c.id === project.category)?.name}
+                    </p>
+                    <p className="text-xs tracking-[0.15em] text-muted-foreground font-body">
+                      {project.year}
+                    </p>
+                  </div>
+                  <h3 className="text-lg font-display tracking-wide text-foreground group-hover:text-primary transition-colors duration-300">
+                    {project.title}
+                  </h3>
+                </div>
                 {/* Project Card */}
-                <div className="relative aspect-[4/5] overflow-hidden bg-muted/5">
+                <div className={`relative overflow-hidden bg-muted/5 ${project.category === "sewing" ? "aspect-[4/5]" : ""}`}>
                   <div className="h-full overflow-hidden">
                     <img
                       src={project.coverImage}
                       alt={project.title}
-                      className="w-full h-full object-contain transition-opacity duration-700"
+                      className={`w-full object-contain transition-opacity duration-700 ${project.category === "sewing" ? "h-full" : "h-auto"}`}
+                      width={project.category === "projects" ? (project.id === "safar" ? 2000 : 1572) : undefined}
+                      height={project.category === "projects" ? (project.id === "safar" ? 1125 : 2000) : undefined}
                     />
                   </div>
                   
@@ -274,20 +290,6 @@ const Portfolio = () => {
                   </div>
                 </div>
 
-                {/* Project Info */}
-                <div className="mt-5 px-6 md:px-8 space-y-2">
-                  <div className="flex items-center justify-between">
-                    <p className="text-xs tracking-[0.2em] uppercase text-muted-foreground font-body">
-                      {categories.find((c) => c.id === project.category)?.name}
-                    </p>
-                    <p className="text-xs tracking-[0.15em] text-muted-foreground font-body">
-                      {project.year}
-                    </p>
-                  </div>
-                  <h3 className="text-lg font-display tracking-wide text-foreground group-hover:text-primary transition-colors duration-300">
-                    {project.title}
-                  </h3>
-                </div>
               </Button>
             ))}
           </div>
