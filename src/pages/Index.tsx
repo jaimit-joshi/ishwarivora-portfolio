@@ -4,7 +4,7 @@ import HeroSection from "@/components/home/HeroSection";
 import FeaturedProjects from "@/components/home/FeaturedProjects";
 import PhilosophySection from "@/components/home/PhilosophySection";
 import ProjectLightbox from "@/components/ui/ProjectLightbox";
-import heroImage from "@/assets/hero-image.jpg";
+import heroImage from "@/assets/homepage-cover.png.asset.json";
 
 // Geometric Garment collection images
 import geometricGarment1 from "@/assets/geometric-garment-1.jpg";
@@ -68,7 +68,7 @@ const Index = () => {
 
   return (
     <Layout>
-      <HeroSection heroImage={heroImage} />
+      <HeroSection heroImage={heroImage.url} />
       <FeaturedProjects projects={featuredProjects} onProjectClick={openLightbox} />
       <PhilosophySection />
 
