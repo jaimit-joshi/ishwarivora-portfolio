@@ -40,3 +40,11 @@
 - [x] Replace Resume with the current uploaded PDF in an embedded viewer without download links.
 - [x] Rename visible About labels to About Me across the website.
 - [x] Verify both pages and navigation on desktop and mobile.
+
+# Contact form and footer cleanup
+
+- [x] Remove Navigate on About Me and remove the Subject placeholder and Message field from Contact.
+- [x] Reduce the gap between Subject and Send Message and remove simulated success feedback.
+- [x] Connect the user's chosen FormSubmit service to forward the contact form to Gmail.
+- [ ] Activate FormSubmit delivery; requires the owner to confirm its activation email.
+- [x] Verify layout changes and the real FormSubmit handoff; the service reports an activation email was sent to the owner.

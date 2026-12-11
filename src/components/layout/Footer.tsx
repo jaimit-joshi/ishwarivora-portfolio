@@ -1,6 +1,7 @@
-import { Link } from "react-router-dom";
+import { Link, useLocation } from "react-router-dom";
 import { Instagram, Linkedin, Mail } from "lucide-react";
 const Footer = () => {
+  const { pathname } = useLocation();
   const currentYear = new Date().getFullYear();
   return <footer className="bg-background border-t border-border">
       <div className="container-fashion py-16 md:py-20">
@@ -15,9 +16,9 @@ const Footer = () => {
 
           {/* Quick Links */}
           <div className="space-y-4">
-            <h4 className="text-xs tracking-[0.15em] uppercase text-muted-foreground font-body font-medium">
+            {pathname !== "/about" && <h4 className="text-xs tracking-[0.15em] uppercase text-muted-foreground font-body font-medium">
               Navigate
-            </h4>
+            </h4>}
             <div className="flex flex-col gap-3">
               <Link to="/portfolio" className="nav-link w-fit">Portfolio</Link>
               <Link to="/about" className="nav-link w-fit">About Me</Link>

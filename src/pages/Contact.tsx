@@ -1,40 +1,17 @@
 import { useState, useEffect } from "react";
 import { Instagram, Linkedin, Mail, Send } from "lucide-react";
 import Layout from "@/components/layout/Layout";
-import { useToast } from "@/hooks/use-toast";
+import { Button } from "@/components/ui/button";
 const Contact = () => {
   const [isVisible, setIsVisible] = useState(false);
   const [formData, setFormData] = useState({
     name: "",
     email: "",
-    subject: "",
-    message: ""
+    subject: ""
   });
-  const [isSubmitting, setIsSubmitting] = useState(false);
-  const {
-    toast
-  } = useToast();
   useEffect(() => {
     setIsVisible(true);
   }, []);
-  const handleSubmit = async (e: React.FormEvent) => {
-    e.preventDefault();
-    setIsSubmitting(true);
-
-    // Simulate form submission
-    await new Promise(resolve => setTimeout(resolve, 1000));
-    toast({
-      title: "Message Sent",
-      description: "Thank you for reaching out. I'll get back to you soon."
-    });
-    setFormData({
-      name: "",
-      email: "",
-      subject: "",
-      message: ""
-    });
-    setIsSubmitting(false);
-  };
   const handleChange = (e: React.ChangeEvent<HTMLInputElement | HTMLTextAreaElement>) => {
     setFormData(prev => ({
       ...prev,
@@ -64,7 +41,7 @@ const Contact = () => {
           <div className="grid grid-cols-1 lg:grid-cols-2 gap-16 lg:gap-24">
             {/* Contact Form */}
             <div className={`transition-all duration-700 delay-200 ${isVisible ? "opacity-100 translate-y-0" : "opacity-0 translate-y-8"}`}>
-              <form onSubmit={handleSubmit} className="space-y-8">
+              <form action="https://formsubmit.co/vora.ishwari.11@gmail.com" method="POST" className="space-y-8">
                 <div>
                   <label htmlFor="name" className="block text-xs tracking-[0.15em] uppercase text-muted-foreground font-body mb-2">
                     Name
@@ -83,22 +60,15 @@ const Contact = () => {
                   <label htmlFor="subject" className="block text-xs tracking-[0.15em] uppercase text-muted-foreground font-body mb-2">
                     Subject
                   </label>
-                  <input type="text" id="subject" name="subject" value={formData.subject} onChange={handleChange} required className="form-input" placeholder="What's this about?" />
+                  <input type="text" id="subject" name="subject" value={formData.subject} onChange={handleChange} required className="form-input" />
                 </div>
 
-                <div>
-                  <label htmlFor="message" className="block text-xs tracking-[0.15em] uppercase text-muted-foreground font-body mb-2">
-                    Message
-                  </label>
-                  <textarea id="message" name="message" value={formData.message} onChange={handleChange} required className="form-textarea" placeholder="Tell me about your project or inquiry..." />
+                <div className="!mt-4">
+                  <Button type="submit" variant="ghost" className="btn-editorial-filled h-auto rounded-none gap-3 hover:bg-foreground hover:text-background">
+                    Send Message
+                    <Send size={14} />
+                  </Button>
                 </div>
-
-                <button type="submit" disabled={isSubmitting} className="btn-editorial-filled flex items-center gap-3 disabled:opacity-50">
-                  {isSubmitting ? "Sending..." : <>
-                      Send Message
-                      <Send size={14} />
-                    </>}
-                </button>
               </form>
             </div>
 
