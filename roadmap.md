@@ -23,3 +23,8 @@
 
 - [x] Add all pages of Safar, Bridal, Hive & Colony, and Levi's as four Projects collections.
 - [x] Verify full-page viewing and navigation on desktop and mobile without changing Sewing.
+
+# Texture Mapping replacement
+
+- [x] Replace the Animal Prints collection in Projects with all five attached PDF pages.
+- [x] Verify placement and full-page navigation on desktop and mobile.

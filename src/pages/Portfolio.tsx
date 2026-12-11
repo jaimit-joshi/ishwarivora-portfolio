@@ -72,16 +72,11 @@ import levisFinal12 from "@/assets/levis-final-page-12.jpg.asset.json";
 import levisFinal13 from "@/assets/levis-final-page-13.jpg.asset.json";
 import levisFinal14 from "@/assets/levis-final-page-14.jpg.asset.json";
 
-import animalPrintPdf1 from "@/assets/animal-print-pdf-page-1.jpg.asset.json";
-import animalPrintPdf2 from "@/assets/animal-print-pdf-page-2.jpg.asset.json";
-import animalPrintPdf3 from "@/assets/animal-print-pdf-page-3.jpg.asset.json";
-import animalPrintPdf4 from "@/assets/animal-print-pdf-page-4.jpg.asset.json";
-import animalPrintPdf5 from "@/assets/animal-print-pdf-page-5.jpg.asset.json";
-import animalPrintPdf6 from "@/assets/animal-print-pdf-page-6.jpg.asset.json";
-import animalPrintPdf7 from "@/assets/animal-print-pdf-page-7.jpg.asset.json";
-import animalPrintPdf8 from "@/assets/animal-print-pdf-page-8.jpg.asset.json";
-import animalPrintPdf9 from "@/assets/animal-print-pdf-page-9.jpg.asset.json";
-import animalPrintPdf10 from "@/assets/animal-print-pdf-page-10.jpg.asset.json";
+import textureMapping1 from "@/assets/texture-mapping-page-1.jpg.asset.json";
+import textureMapping2 from "@/assets/texture-mapping-page-2.jpg.asset.json";
+import textureMapping3 from "@/assets/texture-mapping-page-3.jpg.asset.json";
+import textureMapping4 from "@/assets/texture-mapping-page-4.jpg.asset.json";
+import textureMapping5 from "@/assets/texture-mapping-page-5.jpg.asset.json";
 
 export const categories = [
   { id: "projects", name: "Projects" },
@@ -123,11 +118,11 @@ export const projects = [
     year: "",
   },
   {
-    id: "animal-print-pdf",
-    title: "Digital Textile Design-Animal Prints",
+    id: "texture-mapping",
+    title: "Digital Textile Design & Texture Mapping",
     category: "projects",
-    coverImage: animalPrintPdf1.url,
-    images: [animalPrintPdf1.url, animalPrintPdf2.url, animalPrintPdf3.url, animalPrintPdf4.url, animalPrintPdf5.url, animalPrintPdf6.url, animalPrintPdf7.url, animalPrintPdf8.url, animalPrintPdf9.url, animalPrintPdf10.url],
+    coverImage: textureMapping1.url,
+    images: [textureMapping1.url, textureMapping2.url, textureMapping3.url, textureMapping4.url, textureMapping5.url],
     year: "",
   },
   // 2025
@@ -279,7 +274,7 @@ const Portfolio = () => {
                       src={project.coverImage}
                       alt={project.title}
                       className={`w-full object-contain transition-opacity duration-700 ${project.category === "sewing" ? "h-full" : "h-auto"}`}
-                      width={project.category === "projects" && project.id !== "non-textile-project" ? (project.id === "safar" ? 2000 : project.id === "animal-print-pdf" ? 1415 : 1572) : undefined}
+                      width={project.category === "projects" && project.id !== "non-textile-project" ? (project.id === "safar" ? 2000 : 1572) : undefined}
                       height={project.category === "projects" && project.id !== "non-textile-project" ? (project.id === "safar" ? 1125 : 2000) : undefined}
                     />
                   </div>

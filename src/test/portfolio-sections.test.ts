@@ -13,7 +13,7 @@ describe("portfolio sections", () => {
     const uploadedProjects = projects.filter((project) => project.category === "projects" && project.id !== "non-textile-project");
     expect(uploadedProjects.map((project) => [project.id, project.images.length])).toEqual([
       ["safar", 12], ["bridal", 6], ["hive-colony", 7], ["levis-final", 14],
-      ["animal-print-pdf", 10],
+      ["texture-mapping", 5],
     ]);
     for (const project of uploadedProjects) {
       expect(project.coverImage).toBe(project.images[0]);
@@ -23,10 +23,17 @@ describe("portfolio sections", () => {
     }
   });
 
+  it("replaces Animal Prints with all five Texture Mapping pages", () => {
+    expect(projects.some((project) => project.id === "animal-print-pdf")).toBe(false);
+    const replacement = projects.find((project) => project.id === "texture-mapping");
+    expect(replacement?.images).toHaveLength(5);
+    expect(replacement?.category).toBe("projects");
+  });
+
   it("places The Non-Textile Project last in Projects with all three images", () => {
     const projectEntries = projects.filter((project) => project.category === "projects");
     expect(projectEntries.map((project) => project.id)).toEqual([
-      "safar", "bridal", "hive-colony", "levis-final", "animal-print-pdf", "non-textile-project",
+      "safar", "bridal", "hive-colony", "levis-final", "texture-mapping", "non-textile-project",
     ]);
     expect(projectEntries.at(-1)?.images).toHaveLength(3);
   });
