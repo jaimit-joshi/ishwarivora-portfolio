@@ -114,7 +114,7 @@ export const projects = [
     title: "Levis - Form in Blue (Tech Packs)",
     category: "projects",
     coverImage: levisFinal1.url,
-    images: [levisFinal1.url, levisFinal2.url, levisFinal3.url, levisFinal4.url, levisFinal5.url, levisFinal6.url, levisFinal7.url, levisFinal8.url, levisFinal9.url, levisFinal10.url, levisFinal11.url, levisFinal12.url, levisFinal13.url, levisFinal14.url],
+    images: [levisFinal1.url, levisFinal2.url, levisFinal3.url, levisFinal4.url, levisFinal5.url, levisFinal6.url, levisFinal7.url, levisFinal8.url, levisFinal9.url, levisFinal10.url, levisFinal11.url, levisFinal12.url, levisFinal13.url],
     year: "",
   },
   {
