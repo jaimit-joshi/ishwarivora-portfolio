@@ -123,7 +123,7 @@ Open to opportunities worldwide<br />
                     Currently Available
                   </span>
                 </div>
-                <p className="body-text-sm text-muted-foreground">Open to internships.</p>
+                <p className="body-text-sm text-muted-foreground">Open to internships and full-time jobs.</p>
               </div>
             </div>
           </div>
