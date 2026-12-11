@@ -13,3 +13,8 @@
 
 - [x] Remove all entries from Projects without altering Sewing or homepage work.
 - [x] Verify Projects is empty and Sewing still opens its collections.
+
+# Light theme
+
+- [x] Switch shared colors to a light editorial palette without changing wording or layout.
+- [x] Verify all pages and collection viewing on desktop and mobile.
