@@ -204,14 +204,9 @@ const Portfolio = () => {
               isVisible ? "opacity-100 translate-y-0" : "opacity-0 translate-y-8"
             }`}
           >
-            <p className="text-xs tracking-[0.3em] uppercase text-primary font-body mb-4">
+            <h1 className="text-xs tracking-[0.3em] uppercase text-primary font-body">
               Portfolio
-            </p>
-            <h1 className="display-heading-md mb-5">SELECTED WORK</h1>
-            <p className="body-text text-muted-foreground max-w-xl mx-auto">
-              A curated collection of fashion design projects spanning collections,
-              technical construction, concept development, and illustration work.
-            </p>
+            </h1>
           </div>
         </div>
       </section>
