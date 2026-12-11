@@ -33,3 +33,10 @@
 
 - [x] Remove the Fashion Design Portfolio heading, featured collections, and philosophy quote and values from the homepage.
 - [x] Verify the cover and remaining links on desktop and mobile, leaving Portfolio collections unchanged.
+
+# Resume and About Me update
+
+- [x] Extract the uploaded resume and update About Me with its summary, education, experience, awards, and competencies.
+- [x] Replace Resume with the current uploaded PDF in an embedded viewer without download links.
+- [x] Rename visible About labels to About Me across the website.
+- [x] Verify both pages and navigation on desktop and mobile.
