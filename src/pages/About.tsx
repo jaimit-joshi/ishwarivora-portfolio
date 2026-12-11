@@ -72,7 +72,6 @@ const About = () => (
             </div>
             <div className="flex flex-wrap gap-4 pt-4">
               <Link to="/portfolio" className="btn-editorial">View Work</Link>
-              <Link to="/resume" className="btn-editorial">View Resume</Link>
             </div>
           </div>
         </div>

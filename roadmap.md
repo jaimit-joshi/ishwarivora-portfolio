@@ -48,3 +48,9 @@
 - [x] Connect the user's chosen FormSubmit service to forward the contact form to Gmail.
 - [ ] Activate FormSubmit delivery; requires the owner to confirm its activation email.
 - [x] Verify layout changes and the real FormSubmit handoff; the service reports an activation email was sent to the owner.
+
+# Resume removal and homepage contrast
+
+- [x] Remove the Resume page and all navigation and About Me links to it.
+- [x] Darken the homepage description without changing its wording or spacing.
+- [x] Verify remaining navigation and description on desktop and mobile.

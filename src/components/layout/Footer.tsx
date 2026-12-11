@@ -22,7 +22,6 @@ const Footer = () => {
             <div className="flex flex-col gap-3">
               <Link to="/portfolio" className="nav-link w-fit">Portfolio</Link>
               <Link to="/about" className="nav-link w-fit">About Me</Link>
-              <Link to="/resume" className="nav-link w-fit">Resume</Link>
               <Link to="/contact" className="nav-link w-fit">Contact</Link>
             </div>
           </div>

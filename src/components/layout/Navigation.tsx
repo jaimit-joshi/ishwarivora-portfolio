@@ -12,9 +12,6 @@ const navLinks = [{
   name: "About Me",
   path: "/about"
 }, {
-  name: "Resume",
-  path: "/resume"
-}, {
   name: "Contact",
   path: "/contact"
 }];

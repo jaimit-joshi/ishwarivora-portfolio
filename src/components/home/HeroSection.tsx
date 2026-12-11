@@ -42,7 +42,7 @@ const HeroSection = ({ heroImage }: HeroSectionProps) => {
 
           {/* Subtitle */}
           <p
-            className={`body-text text-muted-foreground max-w-md mx-auto transition-all duration-700 delay-700 ${
+            className={`body-text text-foreground max-w-md mx-auto transition-all duration-700 delay-700 ${
               isLoaded ? "opacity-100 translate-y-0" : "opacity-0 translate-y-4"
             }`}
           >
