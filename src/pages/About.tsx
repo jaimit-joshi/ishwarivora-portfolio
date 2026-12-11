@@ -39,19 +39,16 @@ const competencies = [
 
 const About = () => (
   <Layout>
-    <section className="pt-12 pb-10 md:pt-14 md:pb-12 bg-background">
+    <section className="pt-8 pb-4 md:pt-10 md:pb-6 bg-background">
       <div className="container-fashion">
-        <p className="text-xs tracking-[0.3em] uppercase text-primary font-body mb-4">About Me</p>
-        <h1 className="display-heading-md">The Designer</h1>
+        <h1 className="text-xs tracking-[0.3em] uppercase text-primary font-body">About Me</h1>
       </div>
     </section>
     <section className="pb-20 md:pb-32 bg-background">
       <div className="container-fashion">
         <div className="grid grid-cols-1 lg:grid-cols-2 gap-10 lg:gap-16 items-start">
           <div className="relative">
-            <div className="aspect-[3/4]">
-              <img src={designerPortrait} alt="Fashion Designer Portrait" className="w-full h-full object-contain" />
-            </div>
+            <img src={designerPortrait} alt="Fashion Designer Portrait" className="w-full h-auto object-contain" />
             <div className="absolute -bottom-4 -right-4 w-full h-full border border-primary/30 -z-10" />
           </div>
           <div className="space-y-8">
@@ -68,7 +65,7 @@ const About = () => (
             <div className="space-y-4 pt-4">
               <h3 className="text-xs tracking-[0.2em] uppercase text-foreground font-body font-medium">Design Interests</h3>
               <div className="flex flex-wrap gap-3">
-                {["Technical Design", "Product Development", "Textile Design", "Fashion Illustration", "Pattern Making", "Draping", "Garment Construction"].map(interest => (
+                {["Technical Design", "Product Development", "Textile Design", "Fashion Illustration", "Pattern Making", "Draping", "Garment Construction", "Ready-to-wear fashion"].map(interest => (
                   <span key={interest} className="px-4 py-2 text-xs tracking-wider uppercase border border-border text-muted-foreground">{interest}</span>
                 ))}
               </div>
