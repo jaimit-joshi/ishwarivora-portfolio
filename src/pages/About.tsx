@@ -89,9 +89,9 @@ const About = () => (
             <p className="body-text-sm text-muted-foreground">Coursework: Digital & Technical Design, Textile Design, Fashion Illustration, Product Development, Pattern Making & Garment Construction, Creative Business Strategy, Fibers, Accessory Design.</p>
           </div>
           <div className="divider" />
-          <div className="space-y-4 body-text-sm text-muted-foreground">
-            <p>Studio Foundation Award — Academic Excellence</p>
-            <p>2nd Place, “The Cut” Upcycling Competition — Hive & Colony x MassArt (June 2026)</p>
+          <div className="space-y-5 border-l-2 border-primary pl-5">
+            <p className="font-display text-xl md:text-2xl font-semibold leading-snug text-foreground">Studio Foundation Award — Academic Excellence</p>
+            <p className="font-display text-xl md:text-2xl font-semibold leading-snug text-foreground">2nd Place, “The Cut” Upcycling Competition — Hive & Colony x MassArt (June 2026)</p>
           </div>
         </div>
         <div className="space-y-8">
