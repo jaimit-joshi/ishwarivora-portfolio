@@ -62,7 +62,7 @@ const ProjectLightbox = ({
         </Button>
 
         {/* Project title and counter */}
-        <div className="absolute top-6 left-6 z-50">
+        <div className="absolute top-6 left-6 right-20 z-50">
           <p className="text-xs tracking-[0.3em] uppercase text-muted-foreground font-body mb-1">
             {projectTitle}
           </p>

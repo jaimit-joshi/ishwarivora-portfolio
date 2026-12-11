@@ -9,10 +9,11 @@ describe("portfolio sections", () => {
     ]);
     expect(projects.every((project) => categories.some((category) => category.id === project.category))).toBe(true);
   });
-  it("includes all four uploaded PDFs with every page in order", () => {
+  it("includes all five uploaded PDFs with every page in order", () => {
     const uploadedProjects = projects.filter((project) => project.category === "projects" && project.id !== "non-textile-project");
     expect(uploadedProjects.map((project) => [project.id, project.images.length])).toEqual([
       ["safar", 12], ["bridal", 6], ["hive-colony", 7], ["levis-final", 14],
+      ["animal-print-pdf", 10],
     ]);
     for (const project of uploadedProjects) {
       expect(project.coverImage).toBe(project.images[0]);
@@ -25,14 +26,15 @@ describe("portfolio sections", () => {
   it("places The Non-Textile Project last in Projects with all three images", () => {
     const projectEntries = projects.filter((project) => project.category === "projects");
     expect(projectEntries.map((project) => project.id)).toEqual([
-      "safar", "bridal", "hive-colony", "levis-final", "non-textile-project",
+      "safar", "bridal", "hive-colony", "levis-final", "animal-print-pdf", "non-textile-project",
     ]);
     expect(projectEntries.at(-1)?.images).toHaveLength(3);
   });
 
-  it("retains the remaining five Sewing collections", () => {
+  it("removes Bandhani Lehenga and retains the remaining four Sewing collections", () => {
+    expect(projects.some((project) => project.id === "bandhani-lehenga")).toBe(false);
     expect(projects.filter((project) => project.category === "sewing").map((project) => project.id)).toEqual([
-      "bandhani-lehenga", "geometric-garment",
+      "geometric-garment",
       "contemporary-top", "flared-skirt", "block-print-dress",
     ]);
   });

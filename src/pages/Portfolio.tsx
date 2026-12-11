@@ -25,10 +25,6 @@ import nonTextile1 from "@/assets/non-textile-1.jpg";
 import nonTextile2 from "@/assets/non-textile-2.jpg";
 import nonTextile3 from "@/assets/non-textile-3.jpg";
 
-// Bandhani Lehenga collection images
-import bandhaniLehenga1 from "@/assets/bandhani-lehenga-1.jpg";
-import bandhaniLehenga2 from "@/assets/bandhani-lehenga-2.jpg";
-
 // Block Print Dress collection images
 import blockPrintDress1 from "@/assets/block-print-dress-1.jpg";
 import blockPrintDress2 from "@/assets/block-print-dress-2.jpg";
@@ -76,6 +72,17 @@ import levisFinal12 from "@/assets/levis-final-page-12.jpg.asset.json";
 import levisFinal13 from "@/assets/levis-final-page-13.jpg.asset.json";
 import levisFinal14 from "@/assets/levis-final-page-14.jpg.asset.json";
 
+import animalPrintPdf1 from "@/assets/animal-print-pdf-page-1.jpg.asset.json";
+import animalPrintPdf2 from "@/assets/animal-print-pdf-page-2.jpg.asset.json";
+import animalPrintPdf3 from "@/assets/animal-print-pdf-page-3.jpg.asset.json";
+import animalPrintPdf4 from "@/assets/animal-print-pdf-page-4.jpg.asset.json";
+import animalPrintPdf5 from "@/assets/animal-print-pdf-page-5.jpg.asset.json";
+import animalPrintPdf6 from "@/assets/animal-print-pdf-page-6.jpg.asset.json";
+import animalPrintPdf7 from "@/assets/animal-print-pdf-page-7.jpg.asset.json";
+import animalPrintPdf8 from "@/assets/animal-print-pdf-page-8.jpg.asset.json";
+import animalPrintPdf9 from "@/assets/animal-print-pdf-page-9.jpg.asset.json";
+import animalPrintPdf10 from "@/assets/animal-print-pdf-page-10.jpg.asset.json";
+
 export const categories = [
   { id: "projects", name: "Projects" },
   { id: "sewing", name: "Sewing" },
@@ -115,6 +122,14 @@ export const projects = [
     images: [levisFinal1.url, levisFinal2.url, levisFinal3.url, levisFinal4.url, levisFinal5.url, levisFinal6.url, levisFinal7.url, levisFinal8.url, levisFinal9.url, levisFinal10.url, levisFinal11.url, levisFinal12.url, levisFinal13.url, levisFinal14.url],
     year: "",
   },
+  {
+    id: "animal-print-pdf",
+    title: "Digital Textile Design-Animal Prints",
+    category: "projects",
+    coverImage: animalPrintPdf1.url,
+    images: [animalPrintPdf1.url, animalPrintPdf2.url, animalPrintPdf3.url, animalPrintPdf4.url, animalPrintPdf5.url, animalPrintPdf6.url, animalPrintPdf7.url, animalPrintPdf8.url, animalPrintPdf9.url, animalPrintPdf10.url],
+    year: "",
+  },
   // 2025
   {
     id: "non-textile-project",
@@ -122,14 +137,6 @@ export const projects = [
     category: "projects",
     coverImage: nonTextile1,
     images: [nonTextile1, nonTextile2, nonTextile3],
-    year: "2025",
-  },
-  {
-    id: "bandhani-lehenga",
-    title: "The Bandhani Lehenga",
-    category: "sewing",
-    coverImage: bandhaniLehenga1,
-    images: [bandhaniLehenga1, bandhaniLehenga2],
     year: "2025",
   },
   // 2024
@@ -272,7 +279,7 @@ const Portfolio = () => {
                       src={project.coverImage}
                       alt={project.title}
                       className={`w-full object-contain transition-opacity duration-700 ${project.category === "sewing" ? "h-full" : "h-auto"}`}
-                      width={project.category === "projects" && project.id !== "non-textile-project" ? (project.id === "safar" ? 2000 : 1572) : undefined}
+                      width={project.category === "projects" && project.id !== "non-textile-project" ? (project.id === "safar" ? 2000 : project.id === "animal-print-pdf" ? 1415 : 1572) : undefined}
                       height={project.category === "projects" && project.id !== "non-textile-project" ? (project.id === "safar" ? 1125 : 2000) : undefined}
                     />
                   </div>
